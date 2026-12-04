@@ -1,0 +1,12 @@
+mysqld: Can't open shared library 'C:\laragon\bin\mysql\mysql-8.4.3-winx64\lib\plugin\component_reference_cache.dll' (errno: 126 A megadott modul nem található.)
+mysqld: Cannot load component from specified URN: 'file://component_reference_cache'.
+2026-12-04T07:08:41.742129Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-04T07:08:41.981098Z 0 [System] [MY-010116] [Server] C:\laragon\bin\mysql\mysql-8.4.3-winx64\bin\mysqld.exe (mysqld 8.4.3) starting as process 13432
+2026-12-04T07:08:42.047766Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-04T07:08:42.145918Z 1 [ERROR] [MY-013039] [InnoDB] Can't create UNDO tablespace innodb_undo_001  since '.\undo_001' already exists.
+2026-12-04T07:08:42.172145Z 1 [ERROR] [MY-012930] [InnoDB] Plugin initialization aborted with error Generic error.
+2026-12-04T07:08:42.227346Z 1 [ERROR] [MY-010334] [Server] Failed to initialize DD Storage Engine
+2026-12-04T07:08:42.228778Z 0 [ERROR] [MY-010020] [Server] Data Dictionary initialization failed.
+2026-12-04T07:08:42.228976Z 0 [ERROR] [MY-010119] [Server] Aborting
+2026-12-04T07:08:42.230201Z 0 [System] [MY-010910] [Server] C:\laragon\bin\mysql\mysql-8.4.3-winx64\bin\mysqld.exe: Shutdown complete (mysqld 8.4.3)  MySQL Community Server - GPL.
+2026-12-04T07:08:42.230381Z 0 [System] [MY-015016] [Server] MySQL Server - end.

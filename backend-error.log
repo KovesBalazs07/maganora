@@ -1,0 +1,504 @@
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\index.js:13:14
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:688:15 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\index.js:13:14
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:688:15 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\tanari-profil.js:17:28
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at router.handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:186:3) {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\index.js:13:14
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:688:15 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}
+Error: connect ECONNREFUSED 127.0.0.1:3306
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:130:31
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:295:15
+    at processParams (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:582:12)
+    at next (C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\node_modules\router\index.js:291:5)
+    at C:\Users\martin.kind\Desktop\maganora-main\Backend\Szerver-side\auth.js:39:5 {
+  errno: -4078,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3306,
+  fatal: true
+}

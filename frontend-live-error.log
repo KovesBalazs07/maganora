@@ -1,0 +1,3164 @@
+8:50:10 [vite] http proxy error: /api/auth/profil
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1864:16)
+8:50:10 [vite] http proxy error: /api/tanarok
+Error: connect ECONNREFUSED 127.0.0.1:3000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1864:16)
+X [ERROR] TS2304: Cannot find name 'idopont'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:166:129:
+      166 │ ....datumKulcs(this.kivalasztottDatum()!) !== idopont.datum) return;
+          ╵                                               ~~~~~~~
+
+
+9:24:17 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:24:53 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:29 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:32 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:35 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:41 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:44 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:47 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:26:50 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:40:47 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:42:18 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:46:25 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/auth/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+9:50:27 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/auth/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+X [ERROR] TS2347: Untyped function calls may not accept type arguments. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:39:14:
+      39 │ ...nst cim = this.elem.nativeElement.querySelector<HTMLElement>('#...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2347: Untyped function calls may not accept type arguments. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:39:14:
+      39 │ ...nst cim = this.elem.nativeElement.querySelector<HTMLElement>('#...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2347: Untyped function calls may not accept type arguments. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:39:14:
+      39 │ ...nst cim = this.elem.nativeElement.querySelector<HTMLElement>('#...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2347: Untyped function calls may not accept type arguments. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:39:14:
+      39 │ ...nst cim = this.elem.nativeElement.querySelector<HTMLElement>('#...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+10:04:11 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/auth/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+X [ERROR] NG2008: Could not find stylesheet file './nyilvanos-profil.css'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:9:130:
+      9 │ ...rok.html', styleUrls:['./tanarok.css', './nyilvanos-profil.css'] })
+        ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'restoredState' does not exist on type 'NavigationExtras'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:37:66:
+      37 │ ...ate ?? navigacio?.extras.restoredState)?.['mentoraKereso'] as K...
+         ╵                             ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'restoredState' does not exist on type 'NavigationExtras'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:37:66:
+      37 │ ...ate ?? navigacio?.extras.restoredState)?.['mentoraKereso'] as K...
+         ╵                             ~~~~~~~~~~~~~
+
+
+10:57:44 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+10:59:31 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+10:59:34 [vite] (client) [console.warn] NG0913: An image with src http://localhost:4200/api/media/78 has intrinsic file dimensions much larger than its rendered size. This can negatively impact application loading performance. For more information about addressing or disabling this warning, see https://v22.angular.dev/errors/NG0913. Find more at https://v22.angular.dev/errors/NG0913
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] Could not resolve "./admin-jelentkezesek/admin-jelentkezesek"
+
+    src/app/app.routes.ts:38:87:
+      38 │ ...=> import('./admin-jelentkezesek/admin-jelentkezesek').then(m =...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2307: Cannot find module './admin-jelentkezesek/admin-jelentkezesek' or its corresponding type declarations. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:38:87:
+      38 │ ...=> import('./admin-jelentkezesek/admin-jelentkezesek').then(m =...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] Could not resolve "./admin-jelentkezesek/admin-jelentkezesek"
+
+    src/app/app.routes.ts:38:87:
+      38 │ ...=> import('./admin-jelentkezesek/admin-jelentkezesek').then(m =...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:47:150:
+      47 │ ...álasztása ({{ urlap.controls.vegzettseg.value.length }})</sum...
+         ╵                             ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettsegek' does not exist on type 'Regisztracio'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:49:27:
+      49 │             @for (opcio of vegzettsegek; track opcio[0]) {
+         ╵                            ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'vegzettseg' does not exist on type 'ɵNonNullableFormControls<{ nev: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; email: (string | ((control: AbstractControl<any, any, any>) => ValidationErrors | null)[])[]; ... 4 more ...; tapasztalat_leiras: (string | ValidatorFn)[]; }>'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:70:
+      50 │ ... [checked]="urlap.controls.vegzettseg.value.includes(opcio[0])"...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2345: Argument of type '"vegzettseg"' is not assignable to parameter of type '"tantargy" | "tanulasi_cel"'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:50:127:
+      50 │ ...[0])" (change)="valasztas('vegzettseg', opcio[0], $any($event.t...
+         ╵                              ~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2307: Cannot find module './admin-jelentkezesek/admin-jelentkezesek' or its corresponding type declarations. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:38:87:
+      38 │ ...=> import('./admin-jelentkezesek/admin-jelentkezesek').then(m =...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+11:45:10 [vite] (client) [console.error] ERROR Error: NG04002: Cannot match any routes. URL Segment: 'admin/jelentkezesek'
+    at Recognizer.noMatchError (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2493:10)
+    at Recognizer.match (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2525:41)
+    at async Recognizer.recognize (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2497:38)
+    at async http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2686:62
+11:45:20 [vite] (client) [console.error] ERROR Error: NG04002: Cannot match any routes. URL Segment: 'admin/jelentkezesek'
+    at Recognizer.noMatchError (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2493:10)
+    at Recognizer.match (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2525:41)
+    at async Recognizer.recognize (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2497:38)
+    at async http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2686:62
+11:46:46 [vite] (client) [console.error] ERROR Error: NG04002: Cannot match any routes. URL Segment: 'admin/jelentkezesek'
+    at Recognizer.noMatchError (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2493:10)
+    at Recognizer.match (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2525:41)
+    at async Recognizer.recognize (http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2497:38)
+    at async http://localhost:4200/@fs/C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/.angular/cache/22.2.7/projekt_frontend/vite/deps/@angular_router.js?v=faca3437:2686:62
+X [ERROR] TS6053: File 'C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/node_modules/typescript/lib/lib.es2022.full.d.ts' not found.
+  The file is in the program because:
+    Default library for target 'es2022' [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Array'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Boolean'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'CallableFunction'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Function'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'IArguments'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'NewableFunction'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Number'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Object'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'Promise'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'RegExp'. [plugin angular-compiler]
+
+
+X [ERROR] TS2318: Cannot find global type 'String'. [plugin angular-compiler]
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/fiok.service.ts:31:11:
+      31 │     tap(({ data }) => this.aktualisFiok.set(data)),
+         ╵            ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/fiok.service.ts:49:13:
+      49 │       tap(({ data }) => this.aktualisFiok.set(data)),
+         ╵              ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/fiok.service.ts:55:13:
+      55 │       tap(({ data }) => this.aktualisFiok.set(data)),
+         ╵              ~~~~
+
+
+X [ERROR] TS2339: Property 'find' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/idopont-opciok.ts:14:15:
+      14 │   return lista.find(item => item.ertek === ertek)?.nev ?? 'Nincs m...
+         ╵                ~~~~
+
+
+X [ERROR] TS7006: Parameter 'item' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/idopont-opciok.ts:14:20:
+      14 │   return lista.find(item => item.ertek === ertek)?.nev ?? 'Nincs m...
+         ╵                     ~~~~
+
+
+X [ERROR] TS2339: Property 'split' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/foglalhatosag.ts:7:44:
+      7 │     const [ora = 0, perc = 0, mp = 0] = ido.split(':').map(Number);
+        ╵                                             ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/foglalhatosag.ts:7:59:
+      7 │     const [ora = 0, perc = 0, mp = 0] = ido.split(':').map(Number);
+        ╵                                                            ~~~~~~
+
+
+X [ERROR] TS2339: Property 'some' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/foglalhatosag.ts:10:67:
+      10 │ ...dopont.diak_id === null && !!idopont.jovobeli && !osszes.some(f =>
+         ╵                                                             ~~~~
+
+
+X [ERROR] TS7006: Parameter 'f' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/foglalhatosag.ts:10:72:
+      10 │ ...dopont.diak_id === null && !!idopont.jovobeli && !osszes.some(f =>
+         ╵                                                                  ^
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:33:28:
+      33 │   private readonly ma = new Date();
+         ╵                             ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:36:40:
+      36 │ ...d readonly honap = signal(new Date(this.ma.getFullYear(), this....
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:37:48:
+      37 │   protected readonly kivalasztottDatum = signal<Date | null>(null);
+         ╵                                                 ~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:67:70:
+      67 │ ...targy, this.keresesTipus, this.keresesCel].filter(Boolean).length;
+         ╵                                               ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Boolean'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:67:77:
+      67 │ ...targy, this.keresesTipus, this.keresesCel].filter(Boolean).length;
+         ╵                                                      ~~~~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:71:63:
+      71 │ ... [...this.celok, cel] : this.celok.filter(ertek => ertek !== cel);
+         ╵                                       ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'ertek' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:71:70:
+      71 │ ... [...this.celok, cel] : this.celok.filter(ertek => ertek !== cel);
+         ╵                                              ~~~~~
+
+
+X [ERROR] TS2339: Property 'toLocaleLowerCase' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:75:95:
+      75 │ ...) && idopont.tanar_nev.toLocaleLowerCase('hu').includes(this.ke...
+         ╵                           ~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:75:144:
+      75 │ ...('hu').includes(this.keresesNev.trim().toLocaleLowerCase('hu')) &&
+         ╵                                    ~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:78:41:
+      78 │       (!this.keresesCel || idopont.celok.includes(this.keresesCel));
+         ╵                                          ~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Intl'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:81:8:
+      81 │     new Intl.DateTimeFormat('hu-HU', { year: 'numeric', month: 'lo...
+         ╵         ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:86:27:
+      86 │     const napokSzama = new Date(datum.getFullYear(), datum.getMont...
+         ╵                            ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:87:15:
+      87 │     return [...Array.from({ length: elsoNap }, () => null),
+         ╵                ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:88:9:
+      88 │       ...Array.from({ length: napokSzama }, (_, index) => index + ...
+         ╵          ~~~~~
+
+
+X [ERROR] TS7006: Parameter '_' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:88:45:
+      88 │ ...  ...Array.from({ length: napokSzama }, (_, index) => index + 1)];
+         ╵                                             ^
+
+
+X [ERROR] TS7006: Parameter 'index' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:88:48:
+      88 │ ...  ...Array.from({ length: napokSzama }, (_, index) => index + 1)];
+         ╵                                                ~~~~~
+
+
+X [ERROR] TS7006: Parameter 'params' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:96:39:
+      96 │     this.route.queryParamMap.subscribe(params => {
+         ╵                                        ~~~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:98:43:
+      98 │ ...st id = rawId && /^[1-9]\d{0,9}$/.test(rawId) ? Number(rawId) : 0;
+         ╵                                      ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:98:57:
+      98 │ ...st id = rawId && /^[1-9]\d{0,9}$/.test(rawId) ? Number(rawId) : 0;
+         ╵                                                    ~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:103:18:
+      103 │           next: ({data}) => { if (this.szurtTanarId === id) this....
+          ╵                   ~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:108:77:
+      108 │ ...d && honap && /^(?:[1-9]\d{3})-(?:0[1-9]|1[0-2])$/.test(honap)) {
+          ╵                                                       ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:109:46:
+      109 │         const [ev, ho] = honap.split('-').map(Number);
+          ╵                                               ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:110:27:
+      110 │         this.honap.set(new Date(ev, ho - 1, 1));
+          ╵                            ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:119:28:
+      119 │   private datumKulcs(datum: Date): string {
+          ╵                             ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:120:33:
+      120 │ ...eturn [datum.getFullYear(), String(datum.getMonth() + 1).padSt...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:121:6:
+      121 │       String(datum.getDate()).padStart(2, '0')].join('-');
+          ╵       ~~~~~~
+
+
+X [ERROR] TS2339: Property 'join' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:121:48:
+      121 │       String(datum.getDate()).padStart(2, '0')].join('-');
+          ╵                                                 ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:124:29:
+      124 │   private datumSzoveg(datum: Date): string {
+          ╵                              ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Intl'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:125:15:
+      125 │     return new Intl.DateTimeFormat('hu-HU', { dateStyle: 'long' }...
+          ╵                ~~~~
+
+
+X [ERROR] TS2339: Property 'exec' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:129:47:
+      129 │ ...t reszek = /^(\d{4})-(\d{2})-(\d{2})$/.exec(idopont.datum || '');
+          ╵                                           ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:130:31:
+      130 │     const datum = reszek ? new Date(Number(reszek[1]), Number(res...
+          ╵                                ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:130:36:
+      130 │ ...t datum = reszek ? new Date(Number(reszek[1]), Number(reszek[2...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:130:55:
+      130 │ ...new Date(Number(reszek[1]), Number(reszek[2]) - 1, Number(resz...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:130:78:
+      130 │ ...ber(reszek[1]), Number(reszek[2]) - 1, Number(reszek[3])) : null;
+          ╵                                           ~~~~~~
+
+
+X [ERROR] TS2339: Property 'exec' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:131:34:
+      131 │ ...onst kezdet = /^\d{2}:\d{2}/.exec(idopont.kezdete || '')?.[0] ...
+          ╵                                 ~~~~
+
+
+X [ERROR] TS2339: Property 'exec' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:132:31:
+      132 │     const veg = /^\d{2}:\d{2}/.exec(idopont.vege || '')?.[0] ?? '';
+          ╵                                ~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:133:39:
+      133 │ ... { tanar: idopont.tanar_nev?.trim() || '', datum: datum && thi...
+          ╵                                 ~~~~
+
+
+X [ERROR] TS2339: Property 'slice' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:137:96:
+      137 │ ...narId, honap: this.datumKulcs(this.honap()).slice(0, 7) } : null;
+          ╵                                                ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:143:23:
+      143 │     this.honap.set(new Date(datum.getFullYear(), datum.getMonth()...
+          ╵                        ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:150:24:
+      150 │     const ujDatum = new Date(datum.getFullYear(), datum.getMonth(...
+          ╵                         ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:171:38:
+      171 │ ... kulcs = this.datumKulcs(new Date(honap.getFullYear(), honap.g...
+          ╵                                 ~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:172:28:
+      172 │     return this.idopontok().filter(idopont => idopont.datum === k...
+          ╵                             ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'idopont' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:172:35:
+      172 │ ...urn this.idopontok().filter(idopont => idopont.datum === kulcs...
+          ╵                                ~~~~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:178:16:
+      178 │     return napi.filter(i => foglalhato(i, this.idopontok())).length;
+          ╵                 ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'i' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:178:23:
+      178 │     return napi.filter(i => foglalhato(i, this.idopontok())).length;
+          ╵                        ^
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:183:36:
+      183 │ ...rn datum ? this.idopontok().filter(idopont => idopont.datum ==...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'idopont' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:183:43:
+      183 │ ...m ? this.idopontok().filter(idopont => idopont.datum === this....
+          ╵                                ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:189:20:
+      189 │     const veg = new Date(kezdet.getFullYear(), kezdet.getMonth() ...
+          ╵                     ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:196:15:
+      196 │       next: ({ data }) => {
+          ╵                ~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:214:38:
+      214 │ ...his.tantargy || !this.celok.length) { this.hiba.set('Válassz ...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:230:35:
+      230 │ ...nst ig = this.datumKulcs(new Date(honap.getFullYear(), honap.g...
+          ╵                                 ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:234:15:
+      234 │       next: ({ data }) => {
+          ╵                ~~~~
+
+
+X [ERROR] TS7006: Parameter 'i' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:238:42:
+      238 │ ...st friss = data.idopontok.find(i => i.id === idopont.id && i.t...
+          ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:258:47:
+      258 │ ...dopontok.update(lista => lista.filter(i => i.id !== idopont.id));
+          ╵                                   ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'i' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:258:54:
+      258 │ ...dopontok.update(lista => lista.filter(i => i.id !== idopont.id));
+          ╵                                          ^
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:274:37:
+      274 │     const indok = this.lemondasIndok.trim();
+          ╵                                      ~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:5:6:
+      5 │       <button type="button" (click)="honapotValt(-1)" aria-label="E...
+        ╵       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:7:6:
+      7 │       <button type="button" (click)="honapotValt(1)" aria-label="K�...
+        ╵       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:26:10:
+      26 │           <button type="button" class="szurok-kapcsolo" [attr.aria...
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:44:14:
+      44 │ ...          <button type="button" class="nap-gomb" [class.ma]="ma...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:83:18:
+      83 │ ...          <button type="button" (click)="foglal(idopont)" [disa...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:84:18:
+      84 │ ...          <button type="button" class="megsem" (click)="foglala...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:86:18:
+      86 │ ...          <button type="button" (click)="foglalastEllenoriz(ido...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:97:81:
+      97 │ ...]="mentes() || !lemondasIndok.trim()">Lemondás megerősítése...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:98:20:
+      98 │ ...          <button type="button" class="megsem" (click)="lemonda...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:101:18:
+      101 │ ...          <button type="button" class="lemondas" (click)="lemo...
+          ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:123:65:
+      123 │ ...checkbox" [checked]="celok.includes(cel.ertek)" (change)="celV...
+          ╵                               ~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.html:123:25:
+      123 │ ...   <label><input type="checkbox" [checked]="celok.includes(cel...
+          ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Naptar.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/naptar/naptar.ts:28:15:
+      28 │   templateUrl: './naptar.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'map' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanari-profil.ts:13:17:
+      13 │   return ertekek.map(x => megnevezes(lista,x)).join(', ');
+         ╵                  ~~~
+
+
+X [ERROR] TS7006: Parameter 'x' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanari-profil.ts:13:21:
+      13 │   return ertekek.map(x => megnevezes(lista,x)).join(', ');
+         ╵                      ^
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanari-profil.ts:19:43:
+      19 │ ...g == null ? ' Ft / óra' : `${String(osszeg).replace(/\B(?=(\d{...
+         ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:18:36:
+      18 │ ...ivate readonly elem: ElementRef<HTMLElement> = inject(ElementRef);
+         ╵                                    ~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'esemeny' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:22:66:
+      22 │ ...adonly routerEsemenyek = this.router.events.subscribe(esemeny => {
+         ╵                                                          ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLDialogElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:39:65:
+      39 │ ...velDialog') private oklevelDialog?: ElementRef<HTMLDialogElement>;
+         ╵                                                   ~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:40:24:
+      40 │   private oklevelNyito: HTMLElement | null = null;
+         ╵                         ~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:56:25:
+      56 │       const kezdet = new Date(); const veg = new Date(kezdet.getFu...
+         ╵                          ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:56:49:
+      56 │ ...= new Date(); const veg = new Date(kezdet.getFullYear(), kezdet...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:57:29:
+      57 │       const datumKulcs = (d: Date) => `${d.getFullYear()}-${String...
+         ╵                              ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:57:60:
+      57 │ ...te) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:57:102:
+      57 │ ...onth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0'...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:60:16:
+      60 │         next: ({data}) => {
+         ╵                 ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:61:45:
+      61 │ ...ta?.szerepkor !== 'diak' || !Array.isArray(data.idopontok)) ret...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:63:23:
+      63 │             if (!i || !Number.isInteger(i.id) || i.id < 1 || typeo...
+         ╵                        ~~~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:63:115:
+      63 │ ...ng' || !/^\d{4}-\d{2}-\d{2}$/.test(i.datum) || i.datum < tol ||...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:63:166:
+      63 │ ...um < tol || i.datum > ig || !Number.isInteger(i.tanar_id) || !(...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:63:222:
+      63 │ ...) || !(i.diak_id === null || Number.isInteger(i.diak_id)) || ![...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:63:261:
+      63 │ ...sInteger(i.diak_id)) || ![0,1].includes(i.jovobeli)) return false;
+         ╵                                   ~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'split' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:65:40:
+      65 │ ... const [ev,ho,nap] = i.datum.split('-').map(Number); const d = ...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:65:55:
+      65 │ ...ap] = i.datum.split('-').map(Number); const d = new Date(ev,ho-...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:65:78:
+      65 │ ...= i.datum.split('-').map(Number); const d = new Date(ev,ho-1,nap);
+         ╵                                                    ~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:66:115:
+      66 │ ...of i.vege === 'string' && ido.test(i.kezdete) && ido.test(i.veg...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:66:138:
+      66 │ ... && ido.test(i.kezdete) && ido.test(i.vege) && i.kezdete < i.vege;
+         ╵                                   ~~~~
+
+
+X [ERROR] TS7006: Parameter 'i' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:69:45:
+      69 │ ...t elso = data.idopontok.filter(i => i.tanar_id === profil.tanar...
+         ╵                                   ^
+
+
+X [ERROR] TS7006: Parameter 'a' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:69:120:
+      69 │ ...lhato(i,data.idopontok)).sort((a,b) => a.datum.localeCompare(b....
+         ╵                                   ^
+
+
+X [ERROR] TS7006: Parameter 'b' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:69:122:
+      69 │ ...ato(i,data.idopontok)).sort((a,b) => a.datum.localeCompare(b.da...
+         ╵                                   ^
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:71:56:
+      71 │           const [ev,ho,nap] = elso.datum.split('-').map(Number);
+         ╵                                                         ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Intl'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:72:29:
+      72 │           const szoveg = new Intl.DateTimeFormat('hu-HU',{dateStyl...
+         ╵                              ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Date'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:72:88:
+      72 │ ...eFormat('hu-HU',{dateStyle:'long'}).format(new Date(ev,ho-1,nap));
+         ╵                                                   ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'history'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:79:57:
+      79 │ ...o?.trigger === 'popstate' ? history.state : navigacio?.extras.s...
+         ╵                                ~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'params' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:81:34:
+      81 │     this.route.paramMap.subscribe(params => {
+         ╵                                   ~~~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:84:51:
+      84 │ ...& /^\/tanarok\/\d+(?:[?#]|$)/.test(elozoUrl) && Number.isSafeIn...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:84:69:
+      84 │ ...?:[?#]|$)/.test(elozoUrl) && Number.isSafeInteger(allapot.tanar...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:87:83:
+      87 │ ..., 'pointerdown', 'keydown']) window.addEventListener(esemeny, t...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:91:21:
+      91 │       if (allapot && Number(id) === allapot.tanarId) this.visszaAl...
+         ╵                      ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'encodeURIComponent'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:92:41:
+      92 │ ... = id ? '/api/tanarok/' + encodeURIComponent(id) : '/api/tanarok';
+         ╵                              ~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:94:16:
+      94 │         next: ({data}) => { if (Array.isArray(data)) this.profilok...
+         ╵                 ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:94:32:
+      94 │         next: ({data}) => { if (Array.isArray(data)) this.profilok...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS7006: Parameter 'r' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:94:200:
+      94 │ ...d + '/media').subscribe({next: r => this.media.set(r.data), err...
+         ╵                                   ^
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:103:14:
+      103 │       next: ({data}) => { this.profilok.set(data); this.betoltes....
+          ╵               ~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:108:23:
+      108 │     return !!(this.nev.trim() || this.tantargy || this.forma || t...
+          ╵                        ~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:111:23:
+      111 │     return [!!this.nev.trim(), !!this.forma, !!this.cel, this.max...
+          ╵                        ~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:111:77:
+      111 │ ...is.forma, !!this.cel, this.maxAr != null].filter(Boolean).length;
+          ╵                                              ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Boolean'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:111:84:
+      111 │ ...is.forma, !!this.cel, this.maxAr != null].filter(Boolean).length;
+          ╵                                                     ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'history'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:116:40:
+      116 │     const { mentoraKereso, ...tobbi } = history.state ?? {};
+          ╵                                         ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'history'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:117:4:
+      117 │     history.replaceState(tobbi, '');
+          ╵     ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'MouseEvent'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:119:33:
+      119 │ ...otected profilMegnyit(event: MouseEvent, tanarId: number): void {
+          ╵                                 ~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:122:43:
+      122 │ ...kartya = (event.currentTarget as HTMLElement).closest('.kartya');
+          ╵                                     ~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:123:176:
+      123 │ ...bbiNyitva, tanarId, scrollY:window.scrollY, kartyaY:kartya?.ge...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'history'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:124:4:
+      124 │     history.replaceState({ ...history.state, mentoraKereso: allap...
+          ╵     ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'history'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:124:30:
+      124 │     history.replaceState({ ...history.state, mentoraKereso: allap...
+          ╵                               ~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'requestAnimationFrame'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:129:17:
+      129 │     this.frame = requestAnimationFrame(() => {
+          ╵                  ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:132:59:
+      132 │ ...tiveElement.querySelector<HTMLElement>(`.kartya[data-tanar-id=...
+          ╵                              ~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Math'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:133:22:
+      133 │       const kartyaY = Math.max(0, Math.min(allapot.kartyaY, windo...
+          ╵                       ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Math'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:133:34:
+      133 │ ... const kartyaY = Math.max(0, Math.min(allapot.kartyaY, window....
+          ╵                                 ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:133:60:
+      133 │ ... Math.max(0, Math.min(allapot.kartyaY, window.innerHeight * .5));
+          ╵                                           ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:134:27:
+      134 │       const cel = kartya ? window.scrollY + kartya.getBoundingCli...
+          ╵                            ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:135:6:
+      135 │       window.scrollTo({ top: Math.max(0, cel), behavior:'instant'...
+          ╵       ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Math'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:135:29:
+      135 │       window.scrollTo({ top: Math.max(0, cel), behavior:'instant'...
+          ╵                              ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'cancelAnimationFrame'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:141:29:
+      141 │     if (this.frame !== null) cancelAnimationFrame(this.frame);
+          ╵                              ~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:143:77:
+      143 │ ... 'pointerdown', 'keydown']) window.removeEventListener(esemeny...
+          ╵                                ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'MouseEvent'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:145:49:
+      145 │   protected okleveletNyit(oklevel: Media, event: MouseEvent): void {
+          ╵                                                  ~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:148:47:
+      148 │     this.oklevelNyito = event.currentTarget as HTMLElement;
+          ╵                                                ~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:150:34:
+      150 │ ...s.korabbiOverflow = { body:document.body.style.overflow, html:...
+          ╵                               ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:150:69:
+      150 │ ....body.style.overflow, html:document.documentElement.style.over...
+          ╵                               ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:151:4:
+      151 │     document.body.style.overflow = 'hidden'; document.documentEle...
+          ╵     ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:151:45:
+      151 │ ...style.overflow = 'hidden'; document.documentElement.style.over...
+          ╵                               ~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLButtonElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:153:25:
+      153 │     dialog.querySelector<HTMLButtonElement>('.oklevel-bezaras')?....
+          ╵                          ~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:157:8:
+      157 │     if (document.activeElement?.classList.contains('oklevel-kepke...
+          ╵         ~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLButtonElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:157:120:
+      157 │ ...eElement.querySelector<HTMLButtonElement>('.oklevel-bezaras')?...
+          ╵                           ~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:162:6:
+      162 │       document.body.style.overflow = this.korabbiOverflow.body; d...
+          ╵       ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:162:64:
+      162 │ ...this.korabbiOverflow.body; document.documentElement.style.over...
+          ╵                               ~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'KeyboardEvent'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:167:30:
+      167 │   protected oklevelTab(event: KeyboardEvent): void {
+          ╵                               ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:170:19:
+      170 │     const elemek = Array.from(dialog?.querySelectorAll<HTMLElemen...
+          ╵                    ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:170:55:
+      170 │ ...(dialog?.querySelectorAll<HTMLElement>('button:not([disabled])...
+          ╵                              ~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:173:26:
+      173 │     if (event.shiftKey && document.activeElement === elso) { even...
+          ╵                           ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:174:32:
+      174 │ ...lse if (!event.shiftKey && document.activeElement === utolso) ...
+          ╵                               ~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'find' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:177:48:
+      177 │ ...adonly video = () => this.media().find(m => m.tipus === 'video');
+          ╵                                      ~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:177:53:
+      177 │ ...adonly video = () => this.media().find(m => m.tipus === 'video');
+          ╵                                           ^
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:178:52:
+      178 │ ...klevelek = () => this.media().filter(m => m.tipus === 'oklevel');
+          ╵                                  ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:178:59:
+      178 │ ...klevelek = () => this.media().filter(m => m.tipus === 'oklevel');
+          ╵                                         ^
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:181:25:
+      181 │     const nev = this.nev.trim().toLocaleLowerCase('hu');
+          ╵                          ~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:182:27:
+      182 │     return this.profilok().filter(p => p.megjelenitett_nev.toLoca...
+          ╵                            ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:182:34:
+      182 │     return this.profilok().filter(p => p.megjelenitett_nev.toLoca...
+          ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:184:57:
+      184 │ ...string): string { return nev.trim().split(/\s+/).slice(0,2).ma...
+          ╵                                 ~~~~
+
+
+X [ERROR] TS7006: Parameter 's' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:184:92:
+      184 │ ...().split(/\s+/).slice(0,2).map(s => s.charAt(0).toLocaleUpperC...
+          ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:11:106:
+      11 │ ..._nev }}</h1>@if (p.tantargyak.length) { <p class="profil-tantar...
+         ╵                                 ~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:16:50:
+      16 │ ...orma !== 'online' && p.varos?.trim()) { <div><dt>Helyszín</dt>...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:28:49:
+      28 │ ...emutatkozas && p.bemutatkozas.trim() !== p.rovid_bemutatkozas?....
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:28:82:
+      28 │ ...m() !== p.rovid_bemutatkozas?.trim()) || p.modszerek) { <sectio...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:28:169:
+      28 │ ...bemutatkozas && p.bemutatkozas.trim() !== p.rovid_bemutatkozas?...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:28:202:
+      28 │ ...im() !== p.rovid_bemutatkozas?.trim()) { <p class="szoveg">{{ p...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:29:30:
+      29 │           @if (p.celcsoportok.length) { <section><h2>Kiket taníto...
+         ╵                               ~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:30:23:
+      30 │           @if (p.celok.length) { <section><h2>Felkészítési cél...
+         ╵                        ~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:33:156:
+      33 │ ...) { <article><button type="button" class="oklevel-belyeg" (clic...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:35:8:
+      35 │         <dialog #oklevelDialog class="oklevel-dialog" aria-labelle...
+         ╵         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:36:110:
+      36 │ ...im }}</h2><button type="button" class="oklevel-bezaras" (click)...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:39:42:
+      39 │ ...vezerlok"><button type="button" (click)="oklevelNagyitva.set(tr...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:39:117:
+      39 │ ...ás</button><button type="button" (click)="oklevelNagyitva.set(...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:41:126:
+      41 │ ...vél képe"><img [src]="mediaUrl(oklevel.id)" [alt]="oklevel.ci...
+         ╵            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:50:6:
+      50 │       <button type="button" class="tovabbi-kapcsolo" [attr.aria-ex...
+         ╵       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:57:52:
+      57 │ ...uveletek"><button type="button" class="gomb szuro-torles" (clic...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:60:56:
+      60 │ ...a() }}</p><button type="button" class="gomb" (click)="tanarokBe...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:63:62:
+      63 │ ...talalatszam" aria-live="polite">{{ eredmenyek.length }} tanár</p>
+         ╵                                                  ~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:66:593:
+      66 │ ...ozas }}</p><a class="gomb" [attr.href]="'/tanarok/' + p.tanar_i...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.html:68:27:
+      68 │           @if (!profilok().length && !vanSzuro) { <p>Jelenleg ninc...
+         ╵                            ~~~~~~
+
+  Error occurs in the template of component Tanarok.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/tanarok/tanarok.ts:12:84:
+      12 │ ...outerLink], templateUrl:'./tanarok.html', styleUrls:['./tanarok...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/bejelentkezes/bejelentkezes.ts:37:47:
+      37 │ ... rawTanar && /^[1-9]\d{0,9}$/.test(rawTanar) && Number(rawTanar...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/bejelentkezes/bejelentkezes.ts:37:65:
+      37 │ ...]\d{0,9}$/.test(rawTanar) && Number(rawTanar) <= 2147483647 ? N...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/bejelentkezes/bejelentkezes.ts:37:98:
+      37 │ ...anar) && Number(rawTanar) <= 2147483647 ? Number(rawTanar) : null;
+         ╵                                              ~~~~~~
+
+
+X [ERROR] TS2339: Property 'test' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/bejelentkezes/bejelentkezes.ts:39:67:
+      39 │ ...:[1-9]\d{3})-(?:0[1-9]|1[0-2])$/.test(rawHonap) ? rawHonap : null;
+         ╵                                     ~~~~
+
+
+X [ERROR] TS7006: Parameter 'profil' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/bejelentkezes/bejelentkezes.ts:45:12:
+      45 │       next: profil => {
+         ╵             ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'item' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:42:84:
+      42 │ ...rol.value, ertek] : control.value.filter(item => item !== ertek));
+         ╵                                             ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Error'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:61:46:
+      61 │ ...r(() => throwError(() => new Error('A regisztráció sikerült,...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Error'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:67:62:
+      67 │ ...his.hiba.set(hiba instanceof Error && !(hiba instanceof HttpErr...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS18046: 'hiba' is of type 'unknown'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:67:110:
+      67 │ ...stanceof HttpErrorResponse) ? hiba.message : fiokHibauzenet(hib...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:30:19:
+      30 │ ...   <label><input type="checkbox" [checked]="urlap.controls.tant...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.html:40:21:
+      40 │ ...   <label><input type="checkbox" [checked]="urlap.controls.tanu...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Regisztracio.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/regisztracio/regisztracio.ts:12:15:
+      12 │   templateUrl: './regisztracio.html',
+         ╵                ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:23:36:
+      23 │ ...ivate readonly elem: ElementRef<HTMLElement> = inject(ElementRef);
+         ╵                                    ~~~~~~~~~~~
+
+
+X [ERROR] TS2583: Cannot find name 'Map'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:24:37:
+      24 │   private readonly piszkozatok = new Map<number, string>();
+         ╵                                      ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'ReturnType'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:26:16:
+      26 │   private ido?: ReturnType<typeof setInterval>;
+         ╵                 ~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'setInterval'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:26:34:
+      26 │   private ido?: ReturnType<typeof setInterval>;
+         ╵                                   ~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:27:61:
+      27 │ ...hild('uzenetLista') private uzenetLista?: ElementRef<HTMLElement>;
+         ╵                                                         ~~~~~~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:32:15:
+      32 │       next: ({ data }) => {
+         ╵                ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:33:24:
+      33 │         const tanarId = Number(this.route.snapshot.queryParamMap.g...
+         ╵                         ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:34:12:
+      34 │         if (Number.isSafeInteger(tanarId) && tanarId > 0 && data.s...
+         ╵             ~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'eredmeny' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:36:27:
+      36 │             next: ({ data: eredmeny }) => { this.aktiv.set(eredmen...
+         ╵                            ~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'hiba' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:37:19:
+      37 │             error: hiba => { this.hiba.set(fiokHibauzenet(hiba)); ...
+         ╵                    ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'setInterval'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:40:19:
+      40 │         this.ido = setInterval(() => this.frissit(), 5000);
+         ╵                    ~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'find' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:46:69:
+      46 │ ...{ return this.beszelgetesek().find(b => b.id === this.aktiv())?...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'b' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:46:74:
+      46 │ ...turn this.beszelgetesek().find(b => b.id === this.aktiv())?.par...
+         ╵                                   ^
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:57:15:
+      57 │       next: ({ data }) => { this.beszelgetesek.set(data); },
+         ╵                ~~~~
+
+
+X [ERROR] TS7006: Parameter 'hiba' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:58:13:
+      58 │       error: hiba => this.hiba.set(fiokHibauzenet(hiba)),
+         ╵              ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:65:15:
+      65 │       next: ({ data }) => { if (this.aktiv() === id) this.uzenetek...
+         ╵                ~~~~
+
+
+X [ERROR] TS7006: Parameter 'hiba' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:66:13:
+      66 │       error: hiba => this.hiba.set(fiokHibauzenet(hiba)),
+         ╵              ~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:71:31:
+      71 │     const szoveg = this.szoveg.trim();
+         ╵                                ~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:75:83:
+      75 │ ...aktiv() === id && this.szoveg.trim() === szoveg) this.szoveg = ...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'hiba' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:76:13:
+      76 │       error: hiba => { this.kuldes.set(false); this.hiba.set(fiokH...
+         ╵              ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:80:23:
+      80 │     if (this.fokusz && window.matchMedia?.('(max-width: 700px)').m...
+         ╵                        ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:81:81:
+      81 │ ...tiveElement.querySelector<HTMLElement>('.mobil-chat-fejlec h2')...
+         ╵                              ~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:81:159:
+      81 │ ...tiveElement.querySelector<HTMLElement>(`.beszelgetes[data-besze...
+         ╵                              ~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'at' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:84:37:
+      84 │     const utolsoId = this.uzenetek().at(-1)?.id ?? 0;
+         ╵                                      ~~
+
+
+X [ERROR] TS2304: Cannot find name 'clearInterval'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:91:38:
+      91 │   ngOnDestroy(): void { if (this.ido) clearInterval(this.ido); }
+         ╵                                       ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.html:11:10:
+      11 │           <button type="button" class="beszelgetes" [attr.data-bes...
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Chat.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:10:84:
+      10 │ ...RouterLink], templateUrl: './chat.html', styleUrl: './chat.css' })
+         ╵                              ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.html:19:12:
+      19 │             <button type="button" class="vissza" (click)="vissza()...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Chat.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:10:84:
+      10 │ ...RouterLink], templateUrl: './chat.html', styleUrl: './chat.css' })
+         ╵                              ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.html:32:66:
+      32 │ ...isabled]="kuldes() || !szoveg.trim()">{{ kuldes() ? 'Küldés�...
+         ╵                                  ~~~~
+
+  Error occurs in the template of component Chat.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/chat/chat.ts:10:84:
+      10 │ ...RouterLink], templateUrl: './chat.html', styleUrl: './chat.css' })
+         ╵                              ~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'find' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:45:
+      36 │ ...only kep = () => this.lista().find(m=>m.tipus === 'profilkep');...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:50:
+      36 │ ... kep = () => this.lista().find(m=>m.tipus === 'profilkep'); pro...
+         ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'find' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:125:
+      36 │ ...ly video = () => this.lista().find(m=>m.tipus === 'video'); pro...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:130:
+      36 │ ...ideo = () => this.lista().find(m=>m.tipus === 'video'); protect...
+         ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:205:
+      36 │ ...y oklevelek = () => this.lista().filter(m=>m.tipus === 'oklevel');
+         ╵                                     ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:36:212:
+      36 │ ...y oklevelek = () => this.lista().filter(m=>m.tipus === 'oklevel');
+         ╵                                            ^
+
+
+X [ERROR] TS2304: Cannot find name 'File'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:37:19:
+      37 │  protected kepFajl:File|null = null; protected videoFajl:File|null...
+         ╵                    ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'File'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:37:57:
+      37 │ ...l = null; protected videoFajl:File|null = null; protected oklev...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'File'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:37:97:
+      37 │ ...= null; protected oklevelFajl:File|null = null; protected kepEl...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'r' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:39:89:
+      39 │ ...i/auth/media').subscribe({next:r=>{this.lista.set(r.data);this....
+         ╵                                   ^
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:39:149:
+      39 │ ...is.betoltes.set(false);},error:e=>{this.hiba.set(fiokHibauzenet...
+         ╵                                   ^
+
+
+X [ERROR] TS2339: Property 'target' does not exist on type 'Event'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:70:
+      40 │ ...ing):void {const file=(event.target as HTMLInputElement).files?...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLInputElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:80:
+      40 │ ...t file=(event.target as HTMLInputElement).files?.[0] || null; t...
+         ╵                            ~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:183:
+      40 │ ...ofilkep'){if(this.kepElonezet)URL.revokeObjectURL(this.kepElone...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:261:
+      40 │ ...jl=file;this.kepElonezet=file?URL.createObjectURL(file):'';} el...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:370:
+      40 │ ...else {if(this.oklevelElonezet)URL.revokeObjectURL(this.oklevelE...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:40:460:
+      40 │ ...ajl=file;this.oklevelElonezet=file?URL.createObjectURL(file):'';}}
+         ╵                                       ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'FormData'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:333:
+      41 │ ...tet.');return;}const adat=new FormData();adat.append('fajl',faj...
+         ╵                                ~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'String'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:482:
+      41 │ ...iras);adat.append('jovahagyas',String(this.engedely));}this.hib...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and 'reportProgress' does not exist in type 'HttpClientCommonOptions'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:653:
+      41 │ ...pus,adat,{observe:'events',reportProgress:true}).subscribe({nex...
+         ╵                             ~~~~~~~~~~~~~~
+
+  The last overload is declared here.
+
+    C:/Users/martin.kind/Desktop/node_modules/@angular/common/types/http.d.ts:1642:4:
+      1642 │     post<T>(url: string, body: any | null, options?: HttpClientC...
+           ╵     ~~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:691:
+      41 │ ...tProgress:true}).subscribe({next:e=>{if(e.type===HttpEventType....
+         ╵                                   ^
+
+
+X [ERROR] TS2304: Cannot find name 'Math'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:765:
+      41 │ ...ss && e.total)this.folyamat.set(Math.round(e.loaded/e.total*100...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:1045:
+      41 │ ...elFajl=null;if(this.oklevelElonezet)URL.revokeObjectURL(this.ok...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:1174:
+      41 │ ...is.kepFajl=null;if(this.kepElonezet)URL.revokeObjectURL(this.ke...
+         ╵                                  ~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:41:1295:
+      41 │ ...ideoFajl=null;this.betolt();}},error:e=>{this.elfoglalt.set(fal...
+         ╵                                   ^
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:42:37:
+      42 │ ...ed torles(m:Media):void {if(!window.confirm('Biztosan végleges...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:42:266:
+      42 │ ...t töröltük.');this.betolt();},error:e=>{this.elfoglalt.set(f...
+         ╵                                ^
+
+
+X [ERROR] TS2304: Cannot find name 'Number'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:43:123:
+      43 │ ....cim,leiras:m.leiras,sorrend:Number(m.sorrend)}).subscribe({nex...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:43:256:
+      43 │ ...ettük.');this.betolt();},error:e=>{this.elfoglalt.set(false);t...
+         ╵                                  ^
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:44:41:
+      44 │ ...y():void {if(this.kepElonezet)URL.revokeObjectURL(this.kepElone...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2304: Cannot find name 'URL'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:44:103:
+      44 │ ...ezet);if(this.oklevelElonezet)URL.revokeObjectURL(this.oklevelE...
+         ╵                                  ~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:15:30:
+      15 │ ...iválasztása<input type="file" accept="image/jpeg,image/png,im...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:16:1:
+      16 │  <button type="button" (click)="feltolt('profilkep')" [disabled]="...
+         ╵  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:17:21:
+      17 │ ...; as m) { <button type="button" class="masodlagos" (click)="tor...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:20:26:
+      20 │ ...iválasztása<input type="file" accept="video/mp4,video/webm" (...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:21:1:
+      21 │  <button type="button" (click)="feltolt('video')" [disabled]="!vid...
+         ╵  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:22:23:
+      22 │ ...; as m) { <button type="button" class="masodlagos" (click)="tor...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:26:20:
+      26 │ ...levél képe<input type="file" accept="image/jpeg,image/png,ima...
+         ╵            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'trim' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:29:87:
+      29 │ ...bled]="!oklevelFajl || !ujCim.trim() || !engedely || elfoglalt(...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:29:1:
+      29 │  <button type="button" (click)="feltolt('oklevel')" [disabled]="!o...
+         ╵  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:30:411:
+      30 │ ...end"></label><button type="button" (click)="frissit(m)" [disabl...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-media.ts:30:502:
+      30 │ ...tése</button><button type="button" class="masodlagos" (click)=...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:32:35:
+      32 │  private readonly elem: ElementRef<HTMLElement> = inject(ElementRef);
+         ╵                                    ~~~~~~~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:36:105:
+      36 │ ...i-profil').subscribe({next: ({data}) => { if(data) this.profil ...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:36:182:
+      36 │ ...betoltes.set(false); }, error: e => { this.hiba.set(fiokHibauze...
+         ╵                                   ^
+
+
+X [ERROR] TS2304: Cannot find name 'MouseEvent'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:37:24:
+      37 │  protected ugras(event: MouseEvent, cel: 'tanari-adatlap' | 'tanar...
+         ╵                         ~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'HTMLElement'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:39:52:
+      39 │ ...m = this.elem.nativeElement.querySelector<HTMLElement>('#' + cel);
+         ╵                                              ~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'indexOf' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:44:87:
+      44 │ ...ean):void { const i = lista.indexOf(ertek); if(kijelolt && i < ...
+         ╵                                ~~~~~~~
+
+
+X [ERROR] TS2339: Property 'push' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:44:131:
+      44 │ ...; if(kijelolt && i < 0) lista.push(ertek); else if(!kijelolt &&...
+         ╵                                  ~~~~
+
+
+X [ERROR] TS2339: Property 'splice' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:44:179:
+      44 │ ...sta.push(ertek); else if(!kijelolt && i >= 0) lista.splice(i,1); }
+         ╵                                                        ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'e' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:45:274:
+      45 │ ...ozást elmentettük.');}, error: e => {this.mentes.set(false); ...
+         ╵                                 ^
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:12:2:
+      12 │   <a href="#tanari-adatlap" (click)="ugras($event, 'tanari-adatlap...
+         ╵   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:13:2:
+      13 │   <a href="#tanari-media" (click)="ugras($event, 'tanari-media')">...
+         ╵   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:14:2:
+      14 │   <a href="#tanari-oklevelek" (click)="ugras($event, 'tanari-oklev...
+         ╵   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:21:160:
+      21 │ ...[checked]="profil.tantargyak.includes(o.ertek)" (change)="valt(...
+         ╵                                ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:21:108:
+      21 │ ...s="jelolo"><input type="checkbox" [checked]="profil.tantargyak....
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:24:160:
+      24 │ ...hecked]="profil.celcsoportok.includes(o.ertek)" (change)="valt(...
+         ╵                                ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:24:106:
+      24 │ ...s="jelolo"><input type="checkbox" [checked]="profil.celcsoporto...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:26:149:
+      26 │ ...eckbox" [checked]="profil.celok.includes(o.ertek)" (change)="va...
+         ╵                                ~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:26:102:
+      26 │ ...lass="jelolo"><input type="checkbox" [checked]="profil.celok.in...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:28:82:
+      28 │ ...nvalid || !profil.tantargyak.length || !profil.celok.length || ...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:28:106:
+      28 │ ...gyak.length || !profil.celok.length || !profil.celcsoportok.len...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/tanari-bemutatkozas.ts:28:137:
+      28 │ ...ngth || !profil.celcsoportok.length">{{ mentes() ? 'Mentés…'...
+         ╵                                 ~~~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:54:63:
+      54 │ ... [...this.celok, cel] : this.celok.filter(ertek => ertek !== cel);
+         ╵                                       ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'ertek' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:54:70:
+      54 │ ... [...this.celok, cel] : this.celok.filter(ertek => ertek !== cel);
+         ╵                                              ~~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:62:15:
+      62 │       next: ({ data }) => {
+         ╵                ~~~~
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:80:15:
+      80 │       next: ({ data }) => this.idopontok.set(data.idopontok),
+         ╵                ~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:91:38:
+      91 │     if (!this.tantargy || !this.celok.length) {
+         ╵                                       ~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.html:13:6:
+      13 │       <button class="masodlagos" type="button" (click)="kijelentke...
+         ╵       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Profil.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:25:15:
+      25 │   templateUrl: './profil.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'includes' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.html:43:61:
+      43 │ ..."checkbox" [checked]="celok.includes(cel.ertek)" (change)="celV...
+         ╵                                ~~~~~~~~
+
+  Error occurs in the template of component Profil.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:25:15:
+      25 │   templateUrl: './profil.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.html:43:21:
+      43 │ ...   <label><input type="checkbox" [checked]="celok.includes(cel....
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Profil.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:25:15:
+      25 │   templateUrl: './profil.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.html:51:113:
+      51 │ ...abled]="idopontMentes() || idopontUrlap.invalid || !celok.length">
+         ╵                                                              ~~~~~~
+
+  Error occurs in the template of component Profil.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:25:15:
+      25 │   templateUrl: './profil.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.html:72:10:
+      72 │           <button class="masodlagos" type="button" (click)="idopon...
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Profil.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/profil/profil.ts:25:15:
+      25 │   templateUrl: './profil.html',
+         ╵                ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:16:8:
+      16 │     if (Array.isArray(v)) return v.join(', ');
+         ╵         ~~~~~
+
+
+X [ERROR] TS2339: Property 'join' does not exist on type 'string | {}'.
+  Property 'join' does not exist on type 'string'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:16:35:
+      16 │     if (Array.isArray(v)) return v.join(', ');
+         ╵                                    ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'JSON'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:17:28:
+      17 │     try { const a:unknown = JSON.parse(v); return Array.isArray(a)...
+         ╵                             ~~~~
+
+
+X [ERROR] TS2304: Cannot find name 'Array'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:17:50:
+      17 │ ...nown = JSON.parse(v); return Array.isArray(a) ? a.join(', ') : ...
+         ╵                                 ~~~~~
+
+
+X [ERROR] TS18046: 'a' is of type 'unknown'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:17:69:
+      17 │ ...(v); return Array.isArray(a) ? a.join(', ') : ''; } catch { ret...
+         ╵                                   ^
+
+
+X [ERROR] TS7006: Parameter 'r' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:21:90:
+      21 │ ...lentkezesek').subscribe({next: r => {this.jelentkezesek.set(r.d...
+         ╵                                   ^
+
+
+X [ERROR] TS2304: Cannot find name 'window'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:24:31:
+      24 │     if (this.folyamatban() || !window.confirm(`${j.nev} jelentkez�...
+         ╵                                ~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.html:5:44:
+      5 │ ...{{hiba()}} <button type="button" (click)="frissit()">Újraprób�...
+        ╵               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component AdminJelentkezesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:6:81:
+      6 │ ...ipe], templateUrl:'./admin-jelentkezesek.html', styleUrl:'./admi...
+        ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.html:7:39:
+      7 │ ... (!hiba() && jelentkezesek().length === 0) { <p>Jelenleg nincs e...
+        ╵                                 ~~~~~~
+
+  Error occurs in the template of component AdminJelentkezesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:6:81:
+      6 │ ...ipe], templateUrl:'./admin-jelentkezesek.html', styleUrl:'./admi...
+        ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.html:14:27:
+      14 │ ..."actions"><button type="button" [disabled]="folyamatban()" (cli...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component AdminJelentkezesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:6:81:
+      6 │ ...ipe], templateUrl:'./admin-jelentkezesek.html', styleUrl:'./admi...
+        ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.html:14:126:
+      14 │ ...yás</button><button type="button" [disabled]="folyamatban()" (...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component AdminJelentkezesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/admin-jelentkezesek/admin-jelentkezesek.ts:6:81:
+      6 │ ...ipe], templateUrl:'./admin-jelentkezesek.html', styleUrl:'./admi...
+        ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2318: Cannot find global type 'Promise'. [plugin angular-compiler]
+
+
+X [ERROR] TS2711: A dynamic import call returns a 'Promise'. Make sure you have a declaration for 'Promise' or include 'ES2015' in your '--lib' option. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:31:82:
+      31 │ ...nent: () => import('./bejelentkezes/bejelentkezes').then(m => m...
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:31:127:
+      31 │ ...port('./bejelentkezes/bejelentkezes').then(m => m.Bejelentkezes)},
+         ╵                                               ^
+
+
+X [ERROR] TS2711: A dynamic import call returns a 'Promise'. Make sure you have a declaration for 'Promise' or include 'ES2015' in your '--lib' option. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:32:81:
+      32 │ ...onent: () => import('./regisztracio/regisztracio').then(m => m....
+         ╵                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:32:124:
+      32 │ ... import('./regisztracio/regisztracio').then(m => m.Regisztracio)},
+         ╵                                                ^
+
+
+X [ERROR] TS2711: A dynamic import call returns a 'Promise'. Make sure you have a declaration for 'Promise' or include 'ES2015' in your '--lib' option. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:36:43:
+      36 │ ...k', loadComponent: () => import('./chat/chat').then(m => m.Chat)},
+         ╵                             ~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:36:70:
+      36 │ ...k', loadComponent: () => import('./chat/chat').then(m => m.Chat)},
+         ╵                                                        ^
+
+
+X [ERROR] TS2711: A dynamic import call returns a 'Promise'. Make sure you have a declaration for 'Promise' or include 'ES2015' in your '--lib' option. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:37:41:
+      37 │ ...oadComponent: () => import('./profil/profil').then(m => m.Profil)}
+         ╵                        ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:37:72:
+      37 │ ...oadComponent: () => import('./profil/profil').then(m => m.Profil)}
+         ╵                                                       ^
+
+
+X [ERROR] TS2711: A dynamic import call returns a 'Promise'. Make sure you have a declaration for 'Promise' or include 'ES2015' in your '--lib' option. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:38:80:
+      38 │ ...nt: () => import('./admin-jelentkezesek/admin-jelentkezesek').t...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'm' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.routes.ts:38:137:
+      38 │ ...lentkezesek/admin-jelentkezesek').then(m => m.AdminJelentkezesek)}
+         ╵                                           ^
+
+
+X [ERROR] TS7031: Binding element 'data' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:25:21:
+      25 │       ).subscribe(({ data }) => { this.ertesitesek.set(data); this...
+         ╵                      ~~~~
+
+
+X [ERROR] TS2339: Property 'filter' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:32:57:
+      32 │ ...ertesitesek.update(lista => lista.filter(item => item.id !== id)),
+         ╵                                      ~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'item' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:32:64:
+      32 │ ...ertesitesek.update(lista => lista.filter(item => item.id !== id)),
+         ╵                                             ~~~~
+
+
+X [ERROR] TS7006: Parameter 'hiba' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:33:13:
+      33 │       error: hiba => this.hiba.set(fiokHibauzenet(hiba)),
+         ╵              ~~~~
+
+
+X [ERROR] TS2339: Property 'length' does not exist on type '{}'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.html:1:19:
+      1 │ @if (ertesitesek().length || hiba()) {
+        ╵                    ~~~~~~
+
+  Error occurs in the template of component Ertesitesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:8:55:
+      8 │ ...itesek', templateUrl: './ertesitesek.html', styleUrl: './ertesit...
+        ╵                          ~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.html:11:8:
+      11 │         <button type="button" (click)="tudomasul(ertesites.id)">Tu...
+         ╵         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component Ertesitesek.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/ertesitesek/ertesitesek.ts:8:55:
+      8 │ ...itesek', templateUrl: './ertesitesek.html', styleUrl: './ertesit...
+        ╵                          ~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.html:21:12:
+      21 │             <button class="nav-register" type="button" (click)="ki...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component App.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.ts:11:15:
+      11 │   templateUrl: './app.html',
+         ╵                ~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.html:29:4:
+      29 │     <details #mobileMenu class="mobile-navigation" (keydown.escape...
+         ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component App.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.ts:11:15:
+      11 │   templateUrl: './app.html',
+         ╵                ~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.html:30:6:
+      30 │       <summary #menuToggle aria-label="Menü">
+         ╵       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component App.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.ts:11:15:
+      11 │   templateUrl: './app.html',
+         ╵                ~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.html:33:6:
+      33 │       <div
+         ╵       ~~~~
+
+  Error occurs in the template of component App.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.ts:11:15:
+      11 │   templateUrl: './app.html',
+         ╵                ~~~~~~~~~~~~
+
+
+X [ERROR] TS2584: Cannot find name 'document'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.html:47:12:
+      47 │             <button type="button" (click)="kijelentkezes()" [disab...
+         ╵             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component App.
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/app/app.ts:11:15:
+      11 │   templateUrl: './app.html',
+         ╵                ~~~~~~~~~~~~
+
+
+X [ERROR] TS7006: Parameter 'err' implicitly has an 'any' type. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/main.ts:6:10:
+      6 │   .catch((err) => console.error(err));
+        ╵           ~~~
+
+
+X [ERROR] TS2584: Cannot find name 'console'. Do you need to change your target library? Try changing the 'lib' compiler option to include 'dom'. [plugin angular-compiler]
+
+    C:/Users/martin.kind/Desktop/maganora-main/projekt_frontend/src/main.ts:6:18:
+      6 │   .catch((err) => console.error(err));
+        ╵                   ~~~~~~~
+
+
