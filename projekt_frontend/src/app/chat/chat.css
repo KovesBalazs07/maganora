@@ -1,0 +1,59 @@
+.chat-oldal { max-width: 1150px; margin: 48px auto; padding: 0 24px 64px; color: #203d35; }
+.oldal-fejlec { margin-bottom: 26px; }
+.oldal-fejlec h1 { margin: 0; color: #173d31; font-size: clamp(2rem, 3vw, 2.5rem); letter-spacing: -.035em; line-height: 1.15; }
+.oldal-fejlec p { margin: 8px 0 0; color: #687d70; font-size: .96rem; }
+.chat-elrendezes { display: grid; grid-template-columns: minmax(230px, 300px) minmax(0, 1fr); min-height: 570px; overflow: hidden; border: 1px solid #dfeae2; border-radius: 18px; background: #fff; box-shadow: 0 15px 40px rgba(27, 68, 46, .06); }
+aside { min-width: 0; border-right: 1px solid #e8efea; background: #fff; }
+.lista-fejlec { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 22px 18px; }
+.lista-fejlec h2 { margin: 0; color: #244437; font-size: 1rem; }
+.darabszam { min-width: 26px; padding: 4px 6px; border-radius: 999px; background: #f0f6f2; color: #577365; text-align: center; font-size: .75rem; font-weight: 700; }
+.beszelgetes-lista { display: grid; gap: 4px; padding: 0 10px 12px; }
+.beszelgetes { display: flex; align-items: center; width: 100%; min-width: 0; gap: 12px; padding: 12px; text-align: left; border: 0; border-radius: 11px; background: transparent; color: #203d35; font: inherit; cursor: pointer; }
+.beszelgetes:hover { background: #f4f8f5; }
+.beszelgetes.aktiv { background: #e8f4ec; }
+.avatar { display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center; border-radius: 14px; background: #dcefe3; color: #1c6a4e; font-size: 1rem; font-weight: 700; }
+.beszelgetes.aktiv .avatar { background: #cee8d8; }
+.beszelgetes-szoveg { display: grid; min-width: 0; gap: 5px; }
+.beszelgetes-szoveg strong { overflow: hidden; color: #233d31; font-size: .9rem; text-overflow: ellipsis; white-space: nowrap; }
+.beszelgetes-szoveg span { overflow: hidden; color: #788a7e; font-size: .8rem; text-overflow: ellipsis; white-space: nowrap; }
+.ures-lista { margin: 8px 12px; color: #6f8276; font-size: .9rem; line-height: 1.55; }
+.uzenet-panel { display: flex; min-width: 0; min-height: 570px; flex-direction: column; background: #fbfdfb; }
+.mobil-chat-fejlec { display: block; padding: 17px 25px; border-bottom: 1px solid #e7efe9; background: #fff; }
+.partner-fejlec { display: flex; align-items: center; gap: 12px; }
+.partner-fejlec h2 { margin: 0; color: #223f31; font-size: .98rem; overflow-wrap: anywhere; }
+.partner-fejlec p { margin: 4px 0 0; color: #809185; font-size: .78rem; }
+.vissza { display: none; }
+.uzenet-lista { display: flex; height: 360px; flex: 1 1 360px; flex-direction: column; gap: 13px; overflow-y: auto; padding: 26px; }
+.uzenet { align-self: flex-start; max-width: min(78%, 470px); padding: 12px 15px 9px; border: 1px solid #e7eee9; border-radius: 15px 15px 15px 4px; background: #fff; box-shadow: 0 2px 6px rgba(30, 65, 45, .03); overflow-wrap: anywhere; }
+.uzenet.sajat { align-self: flex-end; border-color: #d9eede; border-radius: 15px 15px 4px 15px; background: #e2f2e7; }
+.uzenet p { margin: 0; color: #294238; font-size: .92rem; line-height: 1.5; white-space: pre-wrap; }
+.uzenet time { display: block; margin-top: 6px; color: #84988a; font-size: .7rem; }
+.ures-uzenet { margin: auto; color: #7a8e80; text-align: center; font-size: .9rem; }
+form { padding: 18px 24px 22px; border-top: 1px solid #e7efe9; background: #fff; }
+form label { display: block; margin-bottom: 9px; color: #4a6556; font-size: .82rem; font-weight: 700; }
+.uzenet-iras { display: flex; align-items: flex-end; gap: 12px; }
+textarea { box-sizing: border-box; width: 100%; min-width: 0; min-height: 56px; max-height: 180px; resize: vertical; padding: 13px 15px; border: 1px solid #dce8df; border-radius: 10px; background: #fafcfb; color: #203d35; font: inherit; line-height: 1.45; }
+textarea::placeholder { color: #98a89d; }
+form button { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 46px; padding: 0 18px; border: 0; border-radius: 9px; background: #17644f; color: white; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
+form button:hover:not(:disabled) { background: #124d3e; }
+form button:disabled { opacity: .48; cursor: default; }
+form button span { font-size: 1.2rem; }
+.hiba { color: #a33; }
+.ures-panel { display: grid; place-content: center; justify-items: center; flex: 1; padding: 40px; text-align: center; }
+.ures-jel { display: grid; width: 60px; height: 60px; place-items: center; border-radius: 20px; background: #eaf5ee; color: #35775b; font-size: 1.5rem; }
+.ures-panel h2 { margin: 18px 0 5px; color: #264537; font-size: 1.1rem; }
+.ures-panel p { margin: 0; color: #788d7e; font-size: .9rem; }
+@media (max-width: 700px) {
+  .chat-oldal { margin-top: 26px; padding: 0 14px 35px; }
+  .oldal-fejlec { margin-bottom: 20px; }
+  .chat-elrendezes { display: block; min-height: 0; }
+  aside { border-right: 0; }
+  .chat-oldal:not(.chat-nyitva) .uzenet-panel, .chat-nyitva .oldal-fejlec, .chat-nyitva aside { display: none; }
+  .uzenet-panel { min-height: min(610px, calc(100dvh - 110px)); }
+  .mobil-chat-fejlec { padding: 14px 18px; }
+  .vissza { display: inline-flex; align-items: center; min-height: 40px; margin-bottom: 12px; padding: 7px 10px; border: 1px solid #cfe1d4; border-radius: 8px; background: #fff; color: #17644f; font: inherit; font-size: .85rem; cursor: pointer; }
+  .uzenet-lista { height: 300px; padding: 18px; }
+  .uzenet { max-width: 88%; }
+  form { padding: 15px 18px 18px; }
+}
+@media (max-width: 400px) { .uzenet-iras { flex-direction: column; align-items: stretch; } form button { align-self: flex-end; } }

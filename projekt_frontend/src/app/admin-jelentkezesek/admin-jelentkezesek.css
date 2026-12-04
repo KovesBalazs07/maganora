@@ -1,0 +1,7 @@
+.admin-page { max-width: 860px; padding: 2rem 1rem; margin: auto; color: #1b2e28; }
+article { background: white; border: 1px solid #d5e5dc; border-radius: 12px; padding: 1.25rem; margin: 1rem 0; overflow-wrap: anywhere; }
+h2 { font-size: 1.25rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+button { border: 1px solid #17644f; border-radius: 6px; background: #17644f; color: white; padding: .65rem 1rem; cursor: pointer; }
+button:focus-visible { outline: 3px solid #124d3e; outline-offset: 3px; }
+button:disabled { opacity: .6; }

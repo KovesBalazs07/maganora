@@ -1,0 +1,47 @@
+.adatlap { max-width: 1080px; margin: 0 auto; padding: 0; border: 0; background: transparent; display: grid; grid-template-columns: minmax(0, 1fr) 280px; grid-template-areas: 'head booking' 'content booking'; gap: 24px; align-items: start; }
+.adatlap-fejlec { grid-area: head; min-width: 0; padding: 28px; border: 1px solid #dce9de; border-radius: 16px; background: var(--surface); }
+.adatlap .profilfej { align-items: flex-start; gap: 22px; }
+.adatlap .avatar { width: 104px; height: 104px; font-size: 2rem; }
+.adatlap .profilfej h1 { margin: 4px 0 6px; }
+.adatlap .profilfej .profil-tantargyak { color: var(--primary); font-weight: 600; }
+.adatlap .profilfej .profil-rovid { margin-top: 12px; color: var(--text); white-space: pre-line; }
+.profil-tenyek { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 24px 0 0; }
+.profil-tenyek div { min-width: 0; }
+.profil-tenyek dt, .ar-felirat { color: var(--text-secondary); font-size: .85rem; font-weight: 600; }
+.profil-tenyek dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.foglalasi-kartya { grid-area: booking; padding: 24px; border: 1px solid #dce9de; border-radius: 16px; background: var(--surface); }
+.foglalasi-kartya .ar-felirat { margin: 0 0 4px; }
+.foglalasi-kartya .oradij { margin: 0 0 18px; color: var(--text); font-size: 1.4rem; font-weight: 700; }
+.idopont-elozetes { margin-bottom: 18px; padding: 12px; border-radius: 9px; background: var(--mint); overflow-wrap: anywhere; }
+.idopont-elozetes p { margin: 0 0 4px; color: var(--text-secondary); font-size: .85rem; }
+.foglalasi-kartya .profil-muveletek { display: grid; gap: 10px; margin: 0; }
+.foglalasi-kartya .gomb { display: flex; justify-content: center; align-items: center; box-sizing: border-box; min-height: 48px; text-align: center; }
+.foglalasi-kartya .uzenet-gomb { margin: 0; border: 1px solid var(--primary); background: var(--surface); color: var(--primary); }
+.foglalasi-kartya .uzenet-gomb:hover, .foglalasi-kartya .uzenet-gomb:active { background: var(--mint); color: var(--primary-hover); }
+.adatlap-tartalom { grid-area: content; min-width: 0; padding: 4px 28px; overflow-wrap: anywhere; }
+.adatlap .adatlap-tartalom section { margin: 0 0 32px; }
+.adatlap-tartalom h2 { margin: 0 0 10px; font-size: 1.25rem; }
+.adatlap-tartalom h3 { margin: 20px 0 8px; font-size: 1rem; }
+.adatlap-tartalom p { margin: 0; }
+.adatlap-tartalom video { display: block; max-width: 100%; }
+.adatlap .oklevel-galeria { grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); }
+.adatlap .oklevel-galeria img { display: block; width: 100%; height: 160px; max-height: none; object-fit: contain; background: var(--surface); border: 1px solid #dce9de; border-radius: 8px; }
+.adatlap .oklevel-galeria h3 { margin: 10px 0 4px; }
+.oklevel-belyeg { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.oklevel-dialog { box-sizing: border-box; width: min(900px, calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 20px; border: 1px solid var(--primary); border-radius: 16px; background: var(--surface); color: var(--text); overflow-y: auto; }
+.oklevel-dialog::backdrop { background: rgba(27, 46, 40, .65); }
+.oklevel-dialog-fejlec { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.oklevel-dialog-fejlec h2 { min-width: 0; overflow-wrap: anywhere; }
+.oklevel-dialog button { min-height: 44px; padding: 8px 12px; border: 1px solid var(--primary); border-radius: 8px; background: var(--surface); color: var(--primary); font: inherit; font-weight: 600; cursor: pointer; }
+.oklevel-dialog button:disabled { opacity: .5; cursor: default; }
+.oklevel-vezerlok { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.oklevel-kepkeret { max-height: 65dvh; overflow: auto; overscroll-behavior: contain; background: var(--page-bg); text-align: center; }
+.oklevel-kepkeret img { display: block; width: auto; height: auto; max-width: 100%; max-height: 65dvh; margin: auto; object-fit: contain; }
+.oklevel-kepkeret.nagyitva img { width: 200%; max-width: none; max-height: none; }
+@media (max-width: 767px) {
+  .adatlap { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'booking' 'content'; gap: 16px; }
+  .adatlap-fejlec, .foglalasi-kartya { padding: 20px; }
+  .adatlap-tartalom { padding: 8px 4px; }
+  .adatlap .avatar { width: 76px; height: 76px; font-size: 1.5rem; }
+  .adatlap .profilfej { gap: 14px; }
+}

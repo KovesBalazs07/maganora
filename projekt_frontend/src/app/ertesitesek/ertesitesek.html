@@ -1,0 +1,15 @@
+@if (ertesitesek().length || hiba()) {
+  <section class="ertesitesek" aria-label="Értesítések" aria-live="polite">
+    @if (hiba()) { <p class="hiba" role="alert">{{ hiba() }}</p> }
+    @for (ertesites of ertesitesek(); track ertesites.id) {
+      <article>
+        <div>
+          <strong>Óralemondás</strong>
+          <p>{{ ertesites.kuldo_nev }} lemondta a(z) {{ ertesites.datum }} napján {{ ertesites.kezdete.slice(0, 5) }}–{{ ertesites.vege.slice(0, 5) }} közötti órát.</p>
+          <p><strong>Indok:</strong> {{ ertesites.indok }}</p>
+        </div>
+        <button type="button" (click)="tudomasul(ertesites.id)">Tudomásul vettem</button>
+      </article>
+    }
+  </section>
+}

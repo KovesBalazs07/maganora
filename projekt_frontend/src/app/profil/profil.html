@@ -1,1 +1,101 @@
-<p>profil works!</p>
+<main class="profil-oldal">
+  <section class="profil-fejlec">
+    <h1>Profil</h1>
+    @if (betoltes()) { <p role="status">Profil betöltése…</p> }
+    @if (profil(); as fiok) {
+      <dl>
+        <div><dt>Név</dt><dd>{{ fiok.nev }}</dd></div>
+        <div><dt>E-mail-cím</dt><dd>{{ fiok.email }}</dd></div>
+        @if (fiok.szerepkor) {
+          <div><dt>Szerepkör</dt><dd>{{ fiok.szerepkor === 'tanar' ? 'Tanár' : 'Diák' }}</dd></div>
+        }
+      </dl>
+      <button class="masodlagos profil-kijelentkezes" type="button" (click)="kijelentkezes()" [disabled]="kijelentkezesFolyamatban()">Kijelentkezés</button>
+      @if (fiok.jelentkezes_allapot) {
+        <div class="jelentkezes-allapot">
+          <span>Tanári jelentkezés</span>
+          <strong class="allapot-jelveny" [class.jovahagyott]="fiok.jelentkezes_allapot === 'approved'" [class.elutasitott]="fiok.jelentkezes_allapot === 'rejected'">{{ fiok.jelentkezes_allapot === 'pending' ? 'Elbírálás alatt' : fiok.jelentkezes_allapot === 'approved' ? 'Jóváhagyva' : 'Elutasítva' }}</strong>
+        </div>
+      }
+      @if (fiok.jelentkezes_allapot === 'pending') {
+        <section class="dokumentumok" aria-labelledby="dokumentumok-cim">
+          <div class="dokumentumok-fejlec">
+            <h2 id="dokumentumok-cim">Jelentkezési dokumentumok</h2>
+            <p>A jelentkezésedhez szükséges dokumentumokat itt töltheted fel vagy cserélheted.</p>
+          </div>
+          <div class="dokumentum-mezok">
+            <div class="dokumentum-mezo">
+              <label for="profil-igazolvany">Személyazonosságot igazoló okmány</label>
+              <input id="profil-igazolvany" type="file" accept="image/jpeg,image/png,application/pdf" aria-describedby="dokumentum-formatum" (change)="dokumentumValasztas('igazolvany', $event)">
+            </div>
+            <div class="dokumentum-mezo">
+              <label for="profil-vegzettseg">Végzettséget igazoló dokumentum</label>
+              <input id="profil-vegzettseg" type="file" accept="image/jpeg,image/png,application/pdf" aria-describedby="dokumentum-formatum" (change)="dokumentumValasztas('vegzettseg', $event)">
+            </div>
+          </div>
+          <p id="dokumentum-formatum" class="dokumentum-formatum">PDF, JPEG vagy PNG · fájlonként legfeljebb 5 MB</p>
+          <button class="elsodleges dokumentum-gomb" type="button" [disabled]="dokumentumKuldes()" (click)="dokumentumokFeltoltese()">{{ dokumentumKuldes() ? 'Feltöltés…' : 'Dokumentumok feltöltése' }}</button>
+          @if (dokumentumUzenet()) { <p class="dokumentum-uzenet" role="status">{{ dokumentumUzenet() }}</p> }
+        </section>
+      }
+    }
+    @if (hiba()) { <p class="hiba" role="alert">{{ hiba() }}</p> }
+    @if (bejelentkezesSzukseges()) { <a routerLink="/bejelentkezes">Bejelentkezés</a> }
+  </section>
+
+  @if (profil()?.szerepkor === 'tanar') {
+    <app-tanari-bemutatkozas />
+    <div class="idopont-resz">
+      <section class="kartya">
+        <h2>Új szabad időpont</h2>
+        <p>Adj meg egy időpontot, amelyre a diákok jelentkezhetnek.</p>
+        <form (ngSubmit)="idopontFelvetele()" #idopontUrlap="ngForm">
+          <label for="profil-datum">Dátum</label>
+          <input id="profil-datum" type="date" name="datum" [(ngModel)]="datum" required>
+          <div class="idok">
+            <div><label for="profil-kezdet">Kezdés</label><input id="profil-kezdet" type="time" name="kezdet" [(ngModel)]="kezdete" required></div>
+            <div><label for="profil-veg">Befejezés</label><input id="profil-veg" type="time" name="veg" [(ngModel)]="vege" required></div>
+          </div>
+          <label for="profil-tantargy">Tantárgy</label>
+          <select id="profil-tantargy" name="tantargy" [(ngModel)]="tantargy" required>
+            <option value="">Válassz tantárgyat</option>
+            @for (opcio of tantargyak; track opcio.ertek) { <option [value]="opcio.ertek">{{ opcio.nev }}</option> }
+          </select>
+          <fieldset class="cel-valaszto">
+            <legend>Óra célja</legend>
+            @for (cel of tanulasiCelok; track cel.ertek) {
+              <label><input type="checkbox" [checked]="celok.includes(cel.ertek)" (change)="celValt(cel.ertek, $any($event.target).checked)">{{ cel.nev }}</label>
+            }
+          </fieldset>
+          <label for="profil-tipus">Óra típusa</label>
+          <select id="profil-tipus" name="tipus" [(ngModel)]="tipus">
+            <option value="online">Online</option>
+            <option value="jelenléti">Jelenléti</option>
+          </select>
+          <button class="elsodleges" type="submit" [disabled]="idopontMentes() || idopontUrlap.invalid || !celok.length">
+            {{ idopontMentes() ? 'Mentés…' : 'Időpont hozzáadása' }}
+          </button>
+        </form>
+        @if (uzenet()) { <p class="siker" role="status">{{ uzenet() }}</p> }
+        @if (idopontHiba()) { <p class="hiba" role="alert">{{ idopontHiba() }}</p> }
+      </section>
+
+      <section class="kartya">
+        <div class="lista-cim"><h2>Időpontjaim</h2><a routerLink="/naptar">Naptár megnyitása</a></div>
+        @if (idopontBetoltes()) { <p role="status">Időpontok betöltése…</p> }
+        @if (!idopontBetoltes() && !idopontHiba()) {
+          @for (idopont of idopontok(); track idopont.id) {
+            <article class="idopont">
+              <div><strong>{{ idopont.datum }}</strong><span>{{ idopont.kezdete.slice(0, 5) }}–{{ idopont.vege.slice(0, 5) }} · {{ idopont.tipus }} · {{ megnevezes(tantargyak, idopont.tantargy) }}</span></div>
+              <span class="allapot">{{ idopont.diak_nev ? 'Foglalt: ' + idopont.diak_nev : 'Szabad' }}</span>
+            </article>
+          } @empty { <p>Még nincs felvett időpontod.</p> }
+        }
+        @if (idopontHiba()) {
+          <p>Az időpontok ellenőrzéséhez próbáld újra.</p>
+          <button class="masodlagos" type="button" (click)="idopontokBetoltese()">Újrapróbálás</button>
+        }
+      </section>
+    </div>
+  }
+</main>

@@ -1,0 +1,74 @@
+<main class="tanarok-oldal">
+  @if (reszletek) {
+    <a routerLink="/tanarok" [state]="visszaAllapot" class="vissza">← Vissza a tanárokhoz</a>
+    @if (betoltes()) { <p role="status">Adatlap betöltése…</p> }
+    @if (hiba()) { <p role="alert">{{ hiba() }}</p> }
+    @if (adatlap(); as p) {
+      <article class="adatlap">
+        <header class="adatlap-fejlec">
+          <div class="profilfej">
+            @if (p.profilkep_id) { <img class="avatar kep" [src]="mediaUrl(p.profilkep_id)" [alt]="p.megjelenitett_nev + profilkepFelirat"> } @else { <div class="avatar" aria-hidden="true">{{ kezdoBetuk(p.megjelenitett_nev) }}</div> }
+            <div><p class="felirat">Tanári adatlap</p><h1>{{ p.megjelenitett_nev }}</h1>@if (p.tantargyak.length) { <p class="profil-tantargyak">{{ listaNevek(tantargyak, p.tantargyak) }}</p> }@if (p.rovid_bemutatkozas) { <p class="profil-rovid">{{ p.rovid_bemutatkozas }}</p> }</div>
+          </div>
+          <dl class="profil-tenyek">
+            @if (p.forma) { <div><dt>Oktatás formája</dt><dd>{{ formaNeve(p.forma) }}</dd></div> }
+            @if (p.tapasztalat != null) { <div><dt>Tapasztalat</dt><dd>{{ p.tapasztalat }} év</dd></div> }
+            @if (p.forma !== 'online' && p.varos?.trim()) { <div><dt>Helyszín</dt><dd>{{ p.varos }}</dd></div> }
+          </dl>
+        </header>
+        <aside class="foglalasi-kartya" aria-label="Foglalás">
+          <p class="ar-felirat">Óradíj</p><p class="oradij">{{ oradijSzoveg(p.oradij) }}</p>
+          @if (idopontElozetes(); as idopont) { <div class="idopont-elozetes"><p>Következő 14 napban elérhető időpont</p><strong>{{ idopont }}</strong></div> }
+          <div class="profil-muveletek">
+            <a class="gomb" routerLink="/naptar" [queryParams]="{tanar: p.tanar_id}">Szabad időpontok</a>
+            <a class="gomb uzenet-gomb" routerLink="/uzenetek" [queryParams]="{tanar: p.tanar_id}">Üzenet küldése</a>
+          </div>
+        </aside>
+        <div class="adatlap-tartalom">
+          @if ((p.bemutatkozas && p.bemutatkozas.trim() !== p.rovid_bemutatkozas?.trim()) || p.modszerek) { <section><h2>Rólam</h2>@if (p.bemutatkozas && p.bemutatkozas.trim() !== p.rovid_bemutatkozas?.trim()) { <p class="szoveg">{{ p.bemutatkozas }}</p> }@if (p.modszerek) { <h3>Oktatási módszereim</h3><p class="szoveg">{{ p.modszerek }}</p> }</section> }
+          @if (p.celcsoportok.length) { <section><h2>Kiket tanítok?</h2><p>{{ listaNevek(celcsoportok, p.celcsoportok) }}</p></section> }
+          @if (p.celok.length) { <section><h2>Felkészítési célok</h2><p>{{ listaNevek(tanulasiCelok, p.celok) }}</p></section> }
+          @if (mediaHiba()) { <p role="alert">A képeket és a videót nem sikerült betölteni.</p> }
+          @if (video(); as m) { <section><h2>Bemutatkozó videó</h2><video controls preload="metadata" [src]="mediaUrl(m.id)"></video></section> }
+          @if (oklevelek().length) { <section><h2>Végzettségek és oklevelek</h2><div class="oklevel-galeria">@for (m of oklevelek(); track m.id) { <article><button type="button" class="oklevel-belyeg" (click)="okleveletNyit(m, $event)" [attr.aria-label]="m.cim + ' megtekintése'"><img [src]="mediaUrl(m.id)" [alt]="m.cim"></button><h3>{{ m.cim }}</h3><p>{{ m.leiras }}</p></article> }</div></section> }
+        </div>
+        <dialog #oklevelDialog class="oklevel-dialog" aria-labelledby="oklevel-dialog-cim" (close)="oklevelBezarva()" (keydown)="oklevelTab($event)">
+          <div class="oklevel-dialog-fejlec"><h2 id="oklevel-dialog-cim">{{ kivalasztottOklevel()?.cim }}</h2><button type="button" class="oklevel-bezaras" (click)="okleveletBezar()">Bezárás</button></div>
+          @if (kivalasztottOklevel(); as oklevel) {
+            @if (oklevel.leiras) { <p>{{ oklevel.leiras }}</p> }
+            <div class="oklevel-vezerlok"><button type="button" (click)="oklevelNagyitva.set(true)">Nagyítás</button><button type="button" (click)="oklevelNagyitva.set(false)">Visszaállítás</button></div>
+            @if (oklevelKepHiba()) { <p role="alert">Az oklevél képe nem tölthető be.</p> }
+            @else { <div class="oklevel-kepkeret" [class.nagyitva]="oklevelNagyitva()" tabindex="0" aria-label="Oklevél képe"><img [src]="mediaUrl(oklevel.id)" [alt]="oklevel.cim" (error)="oklevelKepHibas()"></div> }
+          }
+        </dialog>
+      </article>
+    }
+  } @else {
+    <header class="bevezeto"><p class="felirat">TANULJ A SAJÁT TEMPÓDBAN</p><h1>Találd meg a hozzád illő tanárt</h1><p>Keress tantárgy, cél és oktatási forma szerint.</p></header>
+    <section class="kereso" aria-label="Tanárok keresése">
+      <label class="tantargy-szuro">Tantárgy<select [(ngModel)]="tantargy" [class.aktiv-szuro]="!!tantargy"><option value="">Összes tantárgy</option>@for (o of tantargyak; track o.ertek) { <option [value]="o.ertek">{{ o.nev }}</option> }</select></label>
+      <button type="button" class="tovabbi-kapcsolo" [attr.aria-expanded]="tovabbiNyitva" aria-controls="tovabbi-szurok" (click)="tovabbiNyitva = !tovabbiNyitva">További szűrők@if (tovabbiSzurokSzama) { ({{ tovabbiSzurokSzama }}) }</button>
+      <div id="tovabbi-szurok" class="tovabbi-szurok" [class.nyitva]="tovabbiNyitva">
+      <label class="nev-szuro">Tanár neve<input type="search" [(ngModel)]="nev" [class.aktiv-szuro]="!!nev" placeholder="Név keresése"></label>
+      <label>Oktatás formája<select [(ngModel)]="forma" [class.aktiv-szuro]="!!forma"><option value="">Mindegy</option><option value="online">Online</option><option value="jelenléti">Jelenléti</option></select></label>
+      <label>Felkészítési cél<select [(ngModel)]="cel" [class.aktiv-szuro]="!!cel"><option value="">Összes cél</option>@for (o of tanulasiCelok; track o.ertek) { <option [value]="o.ertek">{{ o.nev }}</option> }</select></label>
+      <label>Legmagasabb nettó óradíj (Ft)<input type="number" min="0" [(ngModel)]="maxAr" [class.aktiv-szuro]="maxAr != null" placeholder="Nincs korlát"></label>
+      </div>
+      @if (vanSzuro) { <div class="szuro-muveletek"><button type="button" class="gomb szuro-torles" (click)="szurokTorlese()">Szűrők törlése</button></div> }
+    </section>
+    @if (betoltes()) { <p role="status">Tanárok betöltése…</p> }
+    @if (hiba()) { <div role="alert"><p>{{ hiba() }}</p><button type="button" class="gomb" (click)="tanarokBetoltese()">Újrapróbálás</button></div> }
+    @if (!betoltes() && !hiba()) {
+      @let eredmenyek = talalatok;
+      <p class="talalatszam" aria-live="polite">{{ eredmenyek.length }} tanár</p>
+      <section class="racsozat" aria-label="Tanárok listája">
+        @for (p of eredmenyek; track p.tanar_id) {
+          <article class="kartya" [attr.data-tanar-id]="p.tanar_id"><div class="profilfej">@if (p.profilkep_id) { <img class="avatar kep" [src]="mediaUrl(p.profilkep_id)" [alt]="p.megjelenitett_nev + profilkepFelirat"> } @else { <div class="avatar">{{ kezdoBetuk(p.megjelenitett_nev) }}</div> }<div><h2>{{ p.megjelenitett_nev }}</h2><p>{{ listaNevek(tantargyak, p.tantargyak) }}</p></div></div><div class="adatok"><span class="oradij">{{ oradijSzoveg(p.oradij) }}</span><span>{{ formaNeve(p.forma) }}</span><span>{{ p.tapasztalat }} év tapasztalat</span></div><p>{{ p.rovid_bemutatkozas }}</p><a class="gomb" [attr.href]="'/tanarok/' + p.tanar_id" (click)="profilMegnyit($event, p.tanar_id)">Adatlap megtekintése</a></article>
+        } @empty {
+          @if (!profilok().length && !vanSzuro) { <p>Jelenleg nincs közzétett tanári adatlap.</p> }
+          @else { <p>Nincs találat a megadott szűrőkkel.</p> }
+        }
+      </section>
+    }
+  }
+</main>

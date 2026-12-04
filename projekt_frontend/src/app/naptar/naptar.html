@@ -1,47 +1,141 @@
-<head>    
-    <meta charset="utf-8">  
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">    
-    <title>Projekt</title>
-    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
-</head>
-<body id="bod">
-    <header>
-    <nav class="container navbar navbar-expand-lg navbar-light ">
-        <div class="container-fluid">
-        <h2>Projekt</h2>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" routerLink="/fooldal">Főoldal</a></li>
-                <li class="nav-item"><a class="nav-link" routerLink="/bejelentkezes">Bejelentkezés</a></li>
-                <li class="nav-item"><a class="nav-link" routerLink="/regisztracio">Regisztráció</a></li>                
-                <li class="nav-item"><a class="nav-link active" routerLink="/naptar">Naptár</a></li>
-                <li class="nav-item"><a class="nav-link" routerLink="/profil">Profil</a></li>    
-                </ul>
-        </div>
-        </div>
-    </nav>
-    </header>
-    <br>
-    <br>
-    <div class="container">
-        <div class="row">
-            <div class="col-xl-6">
-            <p id="datum">{{foglalhato()}}</p>
-            </div>
-            <div class="col-xl-6">
-                <p id="datum">{{foglalt()}}</p>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-xl-6">
-                <div class="datumtarolas"></div>
-            </div>
-            <div class="col-xl-6">
-                <div class="datumtarolas"></div>
-            </div>
-        </div>
+<main class="naptar-oldal" [class.diak-nezet]="szerepkor() === 'diak'">
+  <div class="cim">
+    <div><h1>Naptár</h1><p>Időpontok és foglalások</p></div>
+    <div class="honap-fejlec">
+      <button type="button" (click)="honapotValt(-1)" aria-label="Előző hónap">‹</button>
+      <h2 aria-live="polite">{{ honapNeve() }}</h2>
+      <button type="button" (click)="honapotValt(1)" aria-label="Következő hónap">›</button>
     </div>
-</body>
+  </div>
+
+  @if (!fiok.fiok()) {
+    @if (szurtTanarId) { <p>Kiválasztott tanár: {{ kivalasztottTanarNeve() || ('#' + szurtTanarId) }}</p> }
+    <p class="ertesites"><a routerLink="/bejelentkezes" [queryParams]="belepesiParameterek">Bejelentkezés az időpontokhoz</a></p>
+  }
+  @if (hiba()) { <p class="hiba" role="alert">{{ hiba() }}</p> }
+  @if (siker()) { <p class="ertesites" role="status">{{ siker() }}</p> }
+  @if (betoltes()) { <p role="status">Időpontok betöltése…</p> }
+
+  @if (fiok.fiok()) {
+    <section class="kereso" aria-label="Időpontok keresése">
+      @if (szurtTanarId) { <p>@if (szerepkor() === 'diak') { Kiválasztott tanár: {{ kivalasztottTanarNeve() || ('#' + szurtTanarId) }}. } @else { Egy kiválasztott tanár időpontjai láthatók. } <a routerLink="/naptar">Összes tanár megjelenítése</a></p> }
+      <div class="kereso-fejlec"><h2>Időpont keresése</h2><p>A megjelenített hónap időpontjai között kereshetsz.</p></div>
+      <div class="szurok">
+        <label>Tanár neve<input type="search" [(ngModel)]="keresesNev" [class.aktiv-szuro]="!!keresesNev" placeholder="Név keresése"></label>
+        @if (szerepkor() === 'diak') {
+          <button type="button" class="szurok-kapcsolo" [attr.aria-expanded]="szurokNyitva" aria-controls="naptar-tovabbi-szurok" (click)="szurokNyitva = !szurokNyitva">Szűrők@if (aktivSzurokSzama) { ({{ aktivSzurokSzama }}) }</button>
+        }
+        <div id="naptar-tovabbi-szurok" class="szurok-panel" [class.nyitva]="szurokNyitva">
+        <label>Tantárgy<select [(ngModel)]="keresesTantargy" [class.aktiv-szuro]="!!keresesTantargy"><option value="">Összes tantárgy</option>@for (opcio of tantargyak; track opcio.ertek) { <option [value]="opcio.ertek">{{ opcio.nev }}</option> }</select></label>
+        <label>Óra típusa<select [(ngModel)]="keresesTipus" [class.aktiv-szuro]="!!keresesTipus"><option value="">Összes típus</option><option value="online">Online</option><option value="jelenléti">Jelenléti</option></select></label>
+        <label>Cél<select [(ngModel)]="keresesCel" [class.aktiv-szuro]="!!keresesCel"><option value="">Összes cél</option>@for (opcio of tanulasiCelok; track opcio.ertek) { <option [value]="opcio.ertek">{{ opcio.nev }}</option> }</select></label>
+        </div>
+      </div>
+    </section>
+  }
+  <div class="elrendezes">
+    <section class="naptar" aria-label="Havi naptár">
+      <div class="napok">
+        @for (napnev of napnevek; track napnev) { <div class="napnev" [attr.aria-label]="napnev"><span class="napnev-teljes">{{ napnev }}</span><span class="napnev-rovid" aria-hidden="true">{{ napnev.slice(0, 2) }}</span></div> }
+        @for (nap of napok(); track $index) {
+          @if (nap !== null) {
+            @let szabad = szabadIdopontokSzama(nap);
+            <div class="nap" [class.kivalasztott]="kivalasztottNap(nap)">
+              <button type="button" class="nap-gomb" [class.ma]="maiNap(nap)"
+                [attr.aria-current]="maiNap(nap) ? 'date' : null"
+                [attr.aria-label]="honapNeve() + ' ' + nap + '.' + (maiNap(nap) ? ', mai nap' : '') + (kivalasztottNap(nap) ? ', kiválasztva' : '') + (szabad ? ', ' + szabad + ' szabad időpont' : '')"
+                [attr.aria-pressed]="kivalasztottNap(nap)"
+                (click)="napotValaszt(nap)">{{ nap }}</button>
+              @if (szabad) { <div class="szabad-szam" aria-hidden="true">{{ szabad }} szabad<span class="szabad-szam-reszlet"> időpont</span></div> }
+              @for (idopont of napiIdopontok(nap); track idopont.id) {
+                <div class="esemeny" [class.szabad]="idopont.diak_id === null">
+                  <span>{{ idopont.kezdete.slice(0, 5) }}</span>
+                  <span class="esemeny-leiras">{{ idopont.diak_id === null ? 'Szabad' : 'Foglalt' }} · {{ szerepkor() === 'tanar' ? (idopont.diak_nev || '') : idopont.tanar_nev }}</span>
+                </div>
+              }
+            </div>
+          } @else { <div class="ures" aria-hidden="true"></div> }
+        }
+      </div>
+    </section>
+
+    <aside class="reszletek" [class.napvaltas-a]="szerepkor() === 'diak' && napvaltas() > 0 && napvaltas() % 2 === 1" [class.napvaltas-b]="szerepkor() === 'diak' && napvaltas() > 0 && napvaltas() % 2 === 0">
+      <div role="status" aria-live="polite" aria-atomic="true">
+        @if (foglalasiSiker(); as foglalas) {
+          <div class="foglalas-siker"><span class="siker-pipa" aria-hidden="true">✓</span><div><strong>Sikeres foglalás</strong>@if (foglalas.tanar) { <div>{{ foglalas.tanar }}</div> }@if (foglalas.datum || foglalas.ido) { <div>{{ foglalas.datum }}@if (foglalas.datum && foglalas.ido) { · }<span class="foglalas-ido">{{ foglalas.ido }}</span></div> }</div></div>
+        }
+      </div>
+      @if (kivalasztottDatum()) {
+        <h2>{{ kivalasztottSzoveg() }}</h2>
+        @if (fiok.fiok()) {
+          @for (idopont of kijeloltIdopontok; track idopont.id) {
+            <article class="idopont" [class.szabad]="idopont.diak_id === null" [class.foglalt]="idopont.diak_id !== null">
+              <strong>{{ idopont.diak_id === null ? 'Szabad időpont' : 'Foglalt időpont' }}</strong>
+              <strong>{{ idopont.kezdete.slice(0, 5) }}–{{ idopont.vege.slice(0, 5) }}</strong>
+              <span>{{ szerepkor() === 'tanar' ? (idopont.diak_nev || 'Szabad időpont') : idopont.tanar_nev }}</span>
+              <span>{{ idopont.tipus }} · {{ megnevezes(tantargyak, idopont.tantargy) }}</span>
+              @if (idopont.celok.length) {
+                <span>Célok: @for (cel of idopont.celok; track cel; let utolso = $last) { {{ megnevezes(tanulasiCelok, cel) }}{{ utolso ? '' : ', ' }} }</span>
+              }
+              @if (szerepkor() === 'diak' && idopont.diak_id === null) {
+                @if (foglalando()?.id === idopont.id) {
+                  <p>Biztosan lefoglalod ezt az időpontot?</p>
+                  <button type="button" (click)="foglal(idopont)" [disabled]="mentes()">Foglalás megerősítése</button>
+                  <button type="button" class="megsem" (click)="foglalando.set(null)" [disabled]="mentes()">Mégsem</button>
+                } @else {
+                  <button type="button" (click)="foglalastEllenoriz(idopont)" [disabled]="mentes()">Foglalás</button>
+                }
+              }
+              @if (szerepkor() === 'diak' && idopont.diak_id !== null && idopont.tanarnak_van_fiokja) {
+                <a class="uzenet-gomb" routerLink="/uzenetek" [queryParams]="{tanar: idopont.tanar_id}">Üzenet a tanárnak</a>
+              }
+              @if (idopont.diak_id !== null && idopont.jovobeli) {
+                @if (lemondasId === idopont.id) {
+                  <form (ngSubmit)="lemond()">
+                    <label [for]="'indok-' + idopont.id">A lemondás indoka</label>
+                    <textarea [id]="'indok-' + idopont.id" name="indok" [(ngModel)]="lemondasIndok" maxlength="1000" rows="3" required></textarea>
+                    <button type="submit" [disabled]="mentes() || !lemondasIndok.trim()">Lemondás megerősítése</button>
+                    <button type="button" class="megsem" (click)="lemondasId = null" [disabled]="mentes()">Mégsem</button>
+                  </form>
+                } @else {
+                  <button type="button" class="lemondas" (click)="lemondastNyit(idopont)" [disabled]="mentes()">Óra lemondása</button>
+                }
+              }
+            </article>
+          } @empty {
+            <p>A kiválasztott napon nincs a keresésnek megfelelő időpont.</p>
+          }
+          @if (szerepkor() === 'tanar') {
+            <form (ngSubmit)="idopontFelvetele()">
+              <h3>Szabad időpont hozzáadása</h3>
+              <label for="kezdet">Kezdés</label>
+              <input id="kezdet" name="kezdet" type="time" [(ngModel)]="kezdete" required>
+              <label for="veg">Befejezés</label>
+              <input id="veg" name="veg" type="time" [(ngModel)]="vege" required>
+              <label for="tantargy">Tantárgy</label>
+              <select id="tantargy" name="tantargy" [(ngModel)]="tantargy" required>
+                <option value="">Válassz tantárgyat</option>
+                @for (opcio of tantargyak; track opcio.ertek) { <option [value]="opcio.ertek">{{ opcio.nev }}</option> }
+              </select>
+              <fieldset class="cel-valaszto">
+                <legend>Óra célja</legend>
+                @for (cel of tanulasiCelok; track cel.ertek) {
+                  <label><input type="checkbox" [checked]="celok.includes(cel.ertek)" (change)="celValt(cel.ertek, $any($event.target).checked)">{{ cel.nev }}</label>
+                }
+              </fieldset>
+              <label for="tipus">Óra típusa</label>
+              <select id="tipus" name="tipus" [(ngModel)]="tipus">
+                <option value="online">Online</option>
+                <option value="jelenléti">Jelenléti</option>
+              </select>
+              <button type="submit" [disabled]="mentes()">Időpont hozzáadása</button>
+            </form>
+          }
+        }
+      } @else {
+        <h2>Időpontok</h2>
+        <p>Válassz ki egy napot a részletekhez.</p>
+      }
+    </aside>
+  </div>
+</main>

@@ -1,0 +1,41 @@
+<main class="chat-oldal" [class.chat-nyitva]="mobilChatNyitva()">
+  <header class="oldal-fejlec"><div><h1>Üzenetek</h1><p>Beszélgess a tanároddal vagy a diákoddal.</p></div></header>
+  @if (betoltes()) { <p role="status">Beszélgetések betöltése…</p> }
+  @else if (!fiok.fiok()) { <p>Az üzenetek használatához <a routerLink="/bejelentkezes">jelentkezz be</a>.</p> }
+  @else {
+    @if (hiba()) { <p class="hiba" role="alert">{{ hiba() }}</p> }
+    <div class="chat-elrendezes">
+      <aside aria-label="Beszélgetések">
+        <div class="lista-fejlec"><h2>Beszélgetések</h2><span class="darabszam">{{ beszelgetesek().length }}</span></div>
+        <div class="beszelgetes-lista">
+        @for (beszelgetes of beszelgetesek(); track beszelgetes.id) {
+          <button type="button" class="beszelgetes" [attr.data-beszelgetes-id]="beszelgetes.id" [class.aktiv]="aktiv() === beszelgetes.id" [attr.aria-current]="aktiv() === beszelgetes.id ? 'true' : null" (click)="valaszt(beszelgetes.id)">
+            <span class="avatar" aria-hidden="true">{{ beszelgetes.partner_nev.slice(0, 1).toUpperCase() }}</span>
+            <span class="beszelgetes-szoveg"><strong>{{ beszelgetes.partner_nev }}</strong><span>{{ beszelgetes.utolso_uzenet || 'Új beszélgetés' }}</span></span>
+          </button>
+        } @empty { <p class="ures-lista">Még nincs beszélgetésed. Diákként egy tanár adatlapjáról írhatsz üzenetet.</p> }
+        </div>
+      </aside>
+      <section class="uzenet-panel" aria-label="Üzenetek">
+        @if (aktiv()) {
+          <div class="mobil-chat-fejlec">
+            <button type="button" class="vissza" (click)="vissza()">Vissza a beszélgetésekhez</button>
+            <div class="partner-fejlec"><span class="avatar" aria-hidden="true">{{ aktivPartnerNeve().slice(0, 1).toUpperCase() }}</span><div><h2 tabindex="-1" #chatCim>{{ aktivPartnerNeve() }}</h2><p>Beszélgetés</p></div></div>
+          </div>
+          <div #uzenetLista class="uzenet-lista" aria-live="polite">
+            @for (uzenet of uzenetek(); track uzenet.id) {
+              <article class="uzenet" [class.sajat]="uzenet.kuldo_fiok_id === fiok.fiok()?.id">
+                <p>{{ uzenet.szoveg }}</p><time>{{ uzenet.elkuldve.slice(0, 16) }}</time>
+              </article>
+            } @empty { <p class="ures-uzenet">Még nincs üzenet. Írd meg az elsőt!</p> }
+          </div>
+          <form (ngSubmit)="kuld()">
+            <label for="uzenet">Üzeneted</label>
+            <div class="uzenet-iras"><textarea id="uzenet" name="uzenet" [(ngModel)]="szoveg" maxlength="2000" rows="2" placeholder="Írd ide az üzenetedet…"></textarea>
+            <button type="submit" [disabled]="kuldes() || !szoveg.trim()">{{ kuldes() ? 'Küldés…' : 'Küldés' }} <span aria-hidden="true">→</span></button></div>
+          </form>
+        } @else { <div class="ures-panel"><span class="ures-jel" aria-hidden="true">✉</span><h2>Beszélgetéseid</h2><p>Válassz egy beszélgetést a részletekhez.</p></div> }
+      </section>
+    </div>
+  }
+</main>

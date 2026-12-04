@@ -1,0 +1,67 @@
+.tanarok-oldal { max-width: 1250px; margin: 40px auto; padding: 0 24px 60px; color: #203d35; }
+.uzenet-gomb { margin-left: 10px; }
+.bevezeto { padding: 42px; border-radius: 22px; background-color: #dbe2de; }
+h1 { color:#173f32; font-size:2.4rem; margin: 4px 0 12px; } h2 { color:#204c39; font-size:1.15rem; margin:0 0 8px; } p { line-height:1.6; }
+.felirat { color:#4f8665; font-size:.8rem; font-weight:700; letter-spacing:.08em; margin:0; }
+.kereso { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px; padding:22px; margin:22px 0; background:white; border:1px solid #dce9de; border-radius:16px; }
+label { display:grid; gap:7px; font-size:.85rem; font-weight:600; } input, select { width:100%; box-sizing:border-box; min-height:43px; padding:9px; border:1px solid #d0e2d4; border-radius:8px; background:#fbfdfb; color:#29473a; font:inherit; }
+.racsozat { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }.kartya,.adatlap { padding:26px; background:white; border:1px solid #dce9de; border-radius:16px; box-shadow:0 8px 24px #2049350d; }.kartya { display:flex; flex-direction:column; gap:12px; }.kartya p { margin:0; }.profilfej { display:flex; align-items:center; gap:16px; }.avatar { flex-shrink:0; display:grid; place-items:center; width:60px; height:60px; border-radius:50%; background:#dcefe2; color:#28684b; font-size:1.25rem; font-weight:700; }.adatok { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }.adatok span { padding:5px 9px; border-radius:20px; background:#eef6ef; font-size:.85rem; }.gomb { display:inline-block; align-self:flex-start; padding:10px 15px; border-radius:9px; background:#24654c; color:white; text-decoration:none; font-weight:600; }.gomb:hover { background:#174b36; }.vissza { display:inline-block; margin-bottom:18px; color:#24654c; }.adatlap section { margin:30px 0; }.szoveg { white-space:pre-line; }
+@media(max-width:900px) { .kereso { grid-template-columns:repeat(2,minmax(0,1fr)); } } @media(max-width:550px) { .tanarok-oldal { padding:0 16px 40px; margin-top:20px; }.bevezeto { padding:26px; } h1 { font-size:1.8rem; }.kereso { grid-template-columns:1fr; } }.avatar.kep { object-fit:cover; } video { width:100%; max-width:700px; border-radius:12px; background:#183d2f; } .oklevel-galeria { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; } .oklevel-galeria article { padding:12px; border:1px solid #dce9de; border-radius:12px; } .oklevel-galeria img { width:100%; max-height:200px; object-fit:contain; } .oklevel-galeria h3 { font-size:1rem; }
+.tanarok-oldal, h1, h2, input, select { color: var(--text); }
+.bevezeto, .avatar, .adatok span { background: var(--mint); }
+.felirat { color: var(--text-secondary); }
+.kereso, .kartya, .adatlap, input, select { background: var(--surface); }
+.avatar, .vissza { color: var(--primary); }
+.gomb { background: var(--primary); color: var(--surface); }
+.gomb:hover, .gomb:active { background: var(--primary-hover); color: var(--surface); }
+.kereso .aktiv-szuro { background: var(--mint); border-color: var(--primary); color: var(--text); }
+button.gomb { border: 0; cursor: pointer; }
+.bevezeto { padding: 24px 30px; }
+.bevezeto p:last-child { margin-bottom: 0; }
+.szuro-muveletek { grid-column: 1 / -1; }
+.tovabbi-kapcsolo { display: none; }
+.tovabbi-szurok { display: contents; }
+.talalatszam { margin: 0 0 12px; color: var(--text-secondary); font-weight: 600; }
+.racsozat { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.kartya, .adatlap { box-shadow: none; }
+.profilfej > div:last-child { min-width: 0; }
+.profilfej h1, .profilfej h2 { overflow-wrap: anywhere; }
+.profilfej h2 { font-size: 1.4rem; margin-bottom: 4px; }
+.profilfej p:not(.felirat) { color: var(--text-secondary); margin: 0; overflow-wrap: anywhere; }
+.kartya > p { color: var(--text-secondary); overflow-wrap: anywhere; }
+.adatok { align-items: center; margin: 12px 0; }
+.adatok span { color: var(--text-secondary); overflow-wrap: anywhere; }
+.adatok .oradij { flex-basis: 100%; padding: 0; background: transparent; color: var(--text); font-size: 1rem; font-weight: 700; }
+.kartya .adatok { margin: 0; }
+.kartya > .gomb { margin-top: auto; }
+.adatlap section h2 { font-size: 1.25rem; }
+.oklevel-galeria article { min-width: 0; padding: 0; border: 0; border-radius: 0; overflow-wrap: anywhere; }
+@media (min-width: 551px) {
+  .nev-szuro { grid-column: 1; grid-row: 1; }
+  .tantargy-szuro { grid-column: 2; grid-row: 1; }
+  .adatlap {display:flex;flex-direction:column}
+  .adatlap > .adatok {margin-bottom:0}
+  .profil-muveletek {order:1}
+  .adatlap section {margin:15px 0}
+  .adatlap section:first-of-type {margin-top:30px}
+  .adatlap section:last-of-type {margin-bottom:30px}
+  .adatlap > section > p:last-child {margin-bottom:0}
+}
+@media (max-width: 550px) {
+  .bevezeto { padding: 18px 20px; }
+  .bevezeto h1 { font-size: 1.6rem; margin-bottom: 6px; }
+  .kereso { margin: 14px 0; padding: 16px; }
+  .tovabbi-kapcsolo { display: block; min-height: 44px; padding: 9px 12px; border: 1px solid var(--primary); border-radius: 8px; background: var(--surface); color: var(--primary); text-align: left; font-weight: 600; cursor: pointer; }
+  .tovabbi-kapcsolo:hover { background: var(--mint); }
+  .tovabbi-szurok { display: none; }
+  .tovabbi-szurok.nyitva { display: grid; gap: 14px; }
+  .profil-muveletek {display:grid;gap:10px;margin:18px 0 0}
+  .profil-muveletek .gomb {display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;text-align:center}
+  .profil-muveletek .uzenet-gomb {margin:0;border:1px solid var(--primary);background:var(--surface);color:var(--primary)}
+  .profil-muveletek .uzenet-gomb:hover, .profil-muveletek .uzenet-gomb:active {background:var(--mint);color:var(--primary-hover)}
+  .asztali-felirat {display:none}
+}
+@media (max-width: 550px) and (prefers-reduced-motion: no-preference) {
+  .tovabbi-szurok.nyitva { animation: tanar-szuro-megjelenes 200ms ease-out; }
+  @keyframes tanar-szuro-megjelenes { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+}

@@ -1,0 +1,20 @@
+<main class="admin-page">
+  <h1>Tanári jelentkezések</h1>
+  <p>Az elbírálásra váró jelentkezések.</p>
+  @if (uzenet()) { <p role="status">{{uzenet()}}</p> }
+  @if (hiba()) { <p role="alert">{{hiba()}} <button type="button" (click)="frissit()">Újrapróbálás</button></p> }
+  @if (betoltes()) { <p role="status">Jelentkezések betöltése…</p> }
+  @else if (!hiba() && jelentkezesek().length === 0) { <p>Jelenleg nincs elbírálásra váró jelentkezés.</p> }
+  @for (j of jelentkezesek(); track j.fiok_id) {
+    <article>
+      <h2>{{j.nev}}</h2>
+      <p><strong>Tantárgyak:</strong> {{targyak(j.tantargyak)}}</p>
+      <p><strong>Tapasztalat:</strong> {{j.tapasztalat_leiras}}</p>
+      <p><strong>Jelentkezés dátuma:</strong> {{j.letrehozva | date:'yyyy. MM. dd.'}}</p>
+      @if (j.dokumentumok_szama === 2) {
+        <p><a [href]="'/api/auth/admin/jelentkezesek/' + j.fiok_id + '/dokumentum/igazolvany'" target="_blank" rel="noopener">Igazolvány megtekintése</a> · <a [href]="'/api/auth/admin/jelentkezesek/' + j.fiok_id + '/dokumentum/vegzettseg'" target="_blank" rel="noopener">Végzettség megtekintése</a></p>
+      } @else { <p>A dokumentumok hiányoznak, a jelentkezés nem hagyható jóvá.</p> }
+      <div class="actions"><button type="button" [disabled]="folyamatban() || j.dokumentumok_szama !== 2" (click)="elbiral(j,'approve')">Jóváhagyás</button><button type="button" [disabled]="folyamatban()" (click)="elbiral(j,'reject')">Elutasítás</button></div>
+    </article>
+  }
+</main>

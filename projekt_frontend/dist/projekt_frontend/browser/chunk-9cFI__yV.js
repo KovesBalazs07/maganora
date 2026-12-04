@@ -1,0 +1,1 @@
+import{J as S,k as Ag,lt as g,wt as ye}from"./main-X2RICOYR.js";function w(t){t||(t=g(ye));let i=new S(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(Ag(i))}export{w as t};

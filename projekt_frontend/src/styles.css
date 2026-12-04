@@ -1,1 +1,64 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --page-bg: #F7FAF8;
+  --surface: #FFFFFF;
+  --primary: #17644F;
+  --primary-hover: #124D3E;
+  --mint: #DDF3E8;
+  --text: #1B2E28;
+  --text-secondary: #4A6258;
+  --booked-bg: #FFF1D6;
+  --booked-text: #744B14;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #20312b;
+  background: #f4f7f3;
+}
+body { margin: 0; background: #f4f7f3; color: #20312b; }
+button, input, select { font: inherit; }
+a { color: #24654c; }
+.fiok-panel {
+  box-sizing: border-box;
+  width: min(calc(100% - 32px), 520px);
+  margin: 56px auto;
+  padding: 38px;
+  border: 1px solid #dce7dc;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 40px #23443312;
+}
+.fiok-panel h1 { font-size: 2rem; margin-bottom: 24px; }
+.fiok-panel form { display: grid; gap: 10px; }
+.fiok-panel label { margin-top: 8px; font-weight: 600; }
+.fiok-panel input, .fiok-panel select, .fiok-panel button {
+  box-sizing: border-box; width: 100%; padding: 12px 14px;
+  border: 1px solid #c7d8ca; border-radius: 8px; background: white;
+}
+.fiok-panel button {
+  margin-top: 14px; border-color: #24654c; background: #24654c;
+  color: white; font-weight: 600; cursor: pointer;
+}
+.fiok-panel button:disabled { opacity: .65; }
+.fiok-panel [role="alert"] { color: #aa3333; }
+.tobbvalaszto { border: 1px solid #c7d8ca; border-radius: 8px; }
+.tobbvalaszto summary { padding: 12px 14px; cursor: pointer; }
+.tobbvalaszto > div { display: grid; gap: 10px; padding: 12px 14px; border-top: 1px solid #e0e9e0; }
+.tobbvalaszto label { display: flex; align-items: center; gap: 8px; margin: 0; font-weight: 400; }
+.fiok-panel .tobbvalaszto input { width: auto; }
+@media (max-width: 600px) { .fiok-panel { margin: 24px auto; padding: 24px; } }
+:focus-visible {
+  outline: 3px solid #76ac8e;
+  outline-offset: 3px;
+}
+.fiok-panel input:focus, .fiok-panel select:focus {
+  border-color: #4b8b68;
+}
+.fiok-panel button:not(:disabled):hover {
+  background: #194e39;
+}
+
+html, body { background: var(--page-bg); color: var(--text); }
+a { color: var(--primary); }
+.fiok-panel { background: var(--surface); }
+.fiok-panel button { background: var(--primary); border-color: var(--primary); color: var(--surface); }
+.fiok-panel button:not(:disabled):hover, .fiok-panel button:not(:disabled):active { background: var(--primary-hover); }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.fiok-panel input:focus-visible, .fiok-panel select:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
