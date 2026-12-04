@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "dev":"nodemon index.js"
+    "dev": "nodemon index.js"
   },
   "engines": {
     "node": ">=22"
@@ -17,6 +17,10 @@
   "dependencies": {
     "dotenv": "^18.0.8",
     "express": "^5.3.0",
+    "multer": "^2.5.0",
     "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
