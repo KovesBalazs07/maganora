@@ -1,6 +1,6 @@
 :host { display: block; color: #1d3026; padding-bottom: 48px; }
 .hero, .topics, .process { max-width: 1180px; margin: 0 auto; }
-.hero { margin-top: 30px; padding: 85px 64px; border-radius: 20px; }
+.hero { margin-top: 30px; padding: 85px 64px; border-radius: 20px;}
 .hero-copy { max-width: 720px; }
 h1, h2, h3 { font-weight: 700; letter-spacing: -.025em; }
 h1 { font-size: clamp(2.8rem, 6vw, 4.6rem); line-height: 1.05; margin-bottom: 24px; }
@@ -53,8 +53,6 @@ main{
   background-color: #cbf0d0;
 }
 :host { color: var(--text); }
-main { background: var(--page-bg); }
-.hero { background: var(--mint); }
 .topic-card, .process { background: var(--surface); }
 .hero-description, .section-heading > p, .topic-card p, .process-list p { color: var(--text-secondary); }
 .button { background: var(--primary); color: var(--surface); }

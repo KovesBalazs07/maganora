@@ -1,5 +1,5 @@
 :host { display: block; }
-.site-header { background: #cbf0d0; border-bottom: 1px solid #e1ebe2; }
+.site-header { background-color: #cbf0d0; border-bottom: 1px solid #e1ebe2; }
 .navigation { max-width: 1280px; min-height: 78px; margin: auto; padding: 0 32px; display: flex; align-items: center; gap: 44px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: #24654c; text-decoration: none; font-weight: 800; font-size: 1.35rem; letter-spacing: -.04em; white-space: nowrap; }
 .brand:hover { color: #194e39; }
@@ -24,7 +24,6 @@
 .navigation-links a {
   padding: 8px 0;
 }
-.site-header, .mobile-links { background: var(--surface); }
 .brand, .navigation a:hover, .navigation a.active { color: var(--primary); }
 .navigation-links a, .navigation-actions a { color: var(--text-secondary); }
 .navigation-actions .nav-register { background: var(--primary); color: var(--surface); }
