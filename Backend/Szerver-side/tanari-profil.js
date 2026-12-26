@@ -25,7 +25,7 @@ router.get('/tanarok/:id', async (req, res) => {
 });
 module.exports = { router, sajatVegpontok(auth, belepes) {
   async function tanar(req, res, next) {
-    if (!require('./tanari-jogosultsag')(req.fiok)) return res.status(403).json({error: 'Tanári adatlapot csak jóváhagyott tanár kezelhet.'});
+    if (req.fiok.szerepkor !== 'tanar') return res.status(403).json({error: 'Tanári adatlapot csak tanár kezelhet.'});
     const [rows] = await db.execute('SELECT tanar_id FROM fiok_tanar WHERE fiok_id = ?', [req.fiok.id]);
     if (!rows.length) return res.status(403).json({error: 'A fiókhoz nem tartozik tanári rekord.'});
     req.tanarId = rows[0].tanar_id; next();

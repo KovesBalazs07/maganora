@@ -7,7 +7,7 @@ const db = mysql.createPool({
     password: process.env.DB_PASSWORD || '',
     database: process.env.DB_NAME || 'maganora',
     charset: 'utf8mb4',
-    dateStrings: true
+    dateStrings: true,
 });
 
 module.exports = db;

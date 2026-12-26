@@ -6,9 +6,10 @@ const auth = require('./auth');
 const app = express();
 app.use(express.json());
 app.use('/api/auth', auth);
-app.use('/api', require('./tanari-profil').router);
-app.use('/api', require('./tanari-media').nyilvanos);
+app.use('/api', require('./modules/tanari-profil').router);
+app.use('/api', require('./modules/tanari-media').nyilvanos);
 
+// Ellenőrzi a szerver és az adatbázis kapcsolatát.
 app.get('/api/health', async (req, res) => {
     await db.execute('SELECT 1');
     res.json({ status: 'ok', database: 'ok' });
@@ -31,8 +32,13 @@ app.use((hiba, req, res, next) => {
     if (hiba.code === 'ER_ROW_IS_REFERENCED_2') {
         return res.status(409).json({ error: 'Másik rekord hivatkozik rá, ezért nem törölhető.' });
     }
-    // Do not log request bodies, SQL parameters, or database error messages that may contain user data.
-    console.error('Szerverhiba:', { code: hiba.code, errno: hiba.errno, syscall: hiba.syscall, type: hiba.name });
+    // A naplóba ne kerüljön kérés, SQL-paraméter vagy személyes adatot tartalmazó hibaüzenet.
+    console.error('Szerverhiba:', {
+        code: hiba.code,
+        errno: hiba.errno,
+        syscall: hiba.syscall,
+        type: hiba.name,
+    });
     res.status(500).json({ error: 'A szolgáltatás jelenleg nem érhető el. Próbáld újra később.' });
 });
 

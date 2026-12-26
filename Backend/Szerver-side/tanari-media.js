@@ -4,7 +4,7 @@ const { randomUUID } = require('node:crypto');
 const fs = require('node:fs');
 const fsp = fs.promises;
 const path = require('node:path');
-const db = require('./db');
+const db = require('../db');
 const gyoker = path.resolve(process.env.MEDIA_DIR || path.join(__dirname, 'uploads'));
 fs.mkdirSync(gyoker, { recursive: true });
 const korlatok = { profilkep: 5 * 1024 * 1024, video: 100 * 1024 * 1024, oklevel: 10 * 1024 * 1024 };
@@ -51,7 +51,7 @@ nyilvanos.get('/tanarok/:id/media', async (req,res) => {
 });
 function sajat(auth, belepes) {
   async function tanar(req,res,next) {
-    if (!require('./tanari-jogosultsag')(req.fiok)) return hiba(res,403,'Feltöltést csak jóváhagyott tanár kezelhet.');
+    if (req.fiok.szerepkor !== 'tanar') return hiba(res,403,'Feltöltést csak tanár kezelhet.');
     const [[row]] = await db.execute('SELECT tanar_id FROM fiok_tanar WHERE fiok_id = ?',[req.fiok.id]);
     if (!row) return hiba(res,403,'A fiókhoz nem tartozik tanári rekord.');
     req.tanarId = row.tanar_id; next();
@@ -91,8 +91,12 @@ function sajat(auth, belepes) {
   auth.put('/media/:id',belepes,tanar,async(req,res)=>{
     const {cim,leiras,sorrend} = req.body || {};
     if (!/^\d+$/.test(req.params.id) || typeof cim !== 'string' || !cim.trim() || cim.length > 150 || typeof leiras !== 'string' || leiras.length > 500 || !Number.isInteger(sorrend) || sorrend < 0 || sorrend > 10000) return hiba(res,400,'Ellenőrizd a címet, a leírást és a sorrendet.');
-    const [r] = await db.execute("UPDATE tanari_media SET cim=?, leiras=?, sorrend=? WHERE id=? AND tanar_id=? AND tipus='oklevel'",[cim.trim(),leiras.trim(),sorrend,req.params.id,req.tanarId]);
-    if (!r.affectedRows) return hiba(res,404,'Az oklevél nem található.'); res.json({data:{id:Number(req.params.id)}});
+    const [sorok] = await db.execute("SELECT id FROM tanari_media WHERE id = ? AND tanar_id = ? AND tipus = 'oklevel'",[req.params.id, req.tanarId]);
+
+    if (!sorok.length) return hiba(res, 404, 'Az oklevél nem található.');
+
+    await db.execute("UPDATE tanari_media SET cim=?, leiras=?, sorrend=? WHERE id=? AND tanar_id=? AND tipus='oklevel'",[cim.trim(), leiras.trim(), sorrend, req.params.id, req.tanarId]);
+    res.json({ data: { id: Number(req.params.id) } });
   });
   auth.delete('/media/:id',belepes,tanar,async(req,res)=>{
     if (!/^\d+$/.test(req.params.id)) return hiba(res,404,'A fájl nem található.');

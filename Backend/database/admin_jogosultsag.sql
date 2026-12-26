@@ -1,4 +1,4 @@
-/* Csak kijelölt helyi adatbázison futtatandó; önmagában senkinek nem ad jogot.*/
+-- Csak kijelölt helyi adatbázison futtatandó; önmagában senkinek nem ad jogot.
 CREATE TABLE IF NOT EXISTS admin_jogosultsag (
     fiok_id INT NOT NULL PRIMARY KEY,
     megadva DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
