@@ -7,8 +7,6 @@ export interface Fiok {
   nev: string;
   email: string;
   szerepkor?: 'diak' | 'tanar' | null;
-  jelentkezes_allapot?: 'pending' | 'approved' | 'rejected' | null;
-  admin?: boolean;
 }
 
 export interface RegisztraciosAdatok {
@@ -18,9 +16,7 @@ export interface RegisztraciosAdatok {
   szerepkor: string;
   tantargy: string[];
   tanulasi_cel?: string[];
-  tapasztalat_leiras?: string;
-  igazolvany?: File;
-  vegzettseg?: File;
+  vegzettseg?: string[];
 }
 
 @Injectable({ providedIn: 'root' })
@@ -43,14 +39,6 @@ export class FiokService {
   }
 
   regisztracio(adatok: RegisztraciosAdatok) {
-    if (adatok.szerepkor === 'tanar') {
-      const form = new FormData();
-      for (const key of ['nev', 'email', 'jelszo', 'szerepkor', 'tapasztalat_leiras'] as const) form.append(key, adatok[key] ?? '');
-      form.append('tantargy', JSON.stringify(adatok.tantargy));
-      if (adatok.igazolvany) form.append('igazolvany', adatok.igazolvany);
-      if (adatok.vegzettseg) form.append('vegzettseg', adatok.vegzettseg);
-      return this.http.post<{ data: Fiok }>(`${this.api}/regisztracio`, form);
-    }
     return this.http.post<{ data: Fiok }>(`${this.api}/regisztracio`, adatok);
   }
 

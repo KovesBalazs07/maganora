@@ -3,7 +3,7 @@
     <div><h1>Naptár</h1><p>Időpontok és foglalások</p></div>
     <div class="honap-fejlec">
       <button type="button" (click)="honapotValt(-1)" aria-label="Előző hónap">‹</button>
-      <h2 aria-live="polite">{{ honapNeve() }}</h2>
+      <h2 aria-live="polite">{{ honapNeve }}</h2>
       <button type="button" (click)="honapotValt(1)" aria-label="Következő hónap">›</button>
     </div>
   </div>
@@ -37,13 +37,13 @@
     <section class="naptar" aria-label="Havi naptár">
       <div class="napok">
         @for (napnev of napnevek; track napnev) { <div class="napnev" [attr.aria-label]="napnev"><span class="napnev-teljes">{{ napnev }}</span><span class="napnev-rovid" aria-hidden="true">{{ napnev.slice(0, 2) }}</span></div> }
-        @for (nap of napok(); track $index) {
+        @for (nap of napok; track $index) {
           @if (nap !== null) {
             @let szabad = szabadIdopontokSzama(nap);
             <div class="nap" [class.kivalasztott]="kivalasztottNap(nap)">
               <button type="button" class="nap-gomb" [class.ma]="maiNap(nap)"
                 [attr.aria-current]="maiNap(nap) ? 'date' : null"
-                [attr.aria-label]="honapNeve() + ' ' + nap + '.' + (maiNap(nap) ? ', mai nap' : '') + (kivalasztottNap(nap) ? ', kiválasztva' : '') + (szabad ? ', ' + szabad + ' szabad időpont' : '')"
+                [attr.aria-label]="honapNeve + ' ' + nap + '.' + (maiNap(nap) ? ', mai nap' : '') + (kivalasztottNap(nap) ? ', kiválasztva' : '') + (szabad ? ', ' + szabad + ' szabad időpont' : '')"
                 [attr.aria-pressed]="kivalasztottNap(nap)"
                 (click)="napotValaszt(nap)">{{ nap }}</button>
               @if (szabad) { <div class="szabad-szam" aria-hidden="true">{{ szabad }} szabad<span class="szabad-szam-reszlet"> időpont</span></div> }
@@ -59,14 +59,14 @@
       </div>
     </section>
 
-    <aside class="reszletek" [class.napvaltas-a]="szerepkor() === 'diak' && napvaltas() > 0 && napvaltas() % 2 === 1" [class.napvaltas-b]="szerepkor() === 'diak' && napvaltas() > 0 && napvaltas() % 2 === 0">
+    <aside class="reszletek" [class.napvaltas-a]="szerepkor() === 'diak' && napvaltas > 0 && napvaltas % 2 === 1" [class.napvaltas-b]="szerepkor() === 'diak' && napvaltas > 0 && napvaltas % 2 === 0">
       <div role="status" aria-live="polite" aria-atomic="true">
         @if (foglalasiSiker(); as foglalas) {
           <div class="foglalas-siker"><span class="siker-pipa" aria-hidden="true">✓</span><div><strong>Sikeres foglalás</strong>@if (foglalas.tanar) { <div>{{ foglalas.tanar }}</div> }@if (foglalas.datum || foglalas.ido) { <div>{{ foglalas.datum }}@if (foglalas.datum && foglalas.ido) { · }<span class="foglalas-ido">{{ foglalas.ido }}</span></div> }</div></div>
         }
       </div>
       @if (kivalasztottDatum()) {
-        <h2>{{ kivalasztottSzoveg() }}</h2>
+        <h2>{{ kivalasztottSzoveg }}</h2>
         @if (fiok.fiok()) {
           @for (idopont of kijeloltIdopontok; track idopont.id) {
             <article class="idopont" [class.szabad]="idopont.diak_id === null" [class.foglalt]="idopont.diak_id !== null">
@@ -83,7 +83,7 @@
                   <button type="button" (click)="foglal(idopont)" [disabled]="mentes()">Foglalás megerősítése</button>
                   <button type="button" class="megsem" (click)="foglalando.set(null)" [disabled]="mentes()">Mégsem</button>
                 } @else {
-                  <button type="button" (click)="foglalastEllenoriz(idopont)" [disabled]="mentes()">Foglalás</button>
+                  <button type="button" (click)="foglalasKivalasztasa(idopont)" [disabled]="mentes()">Foglalás</button>
                 }
               }
               @if (szerepkor() === 'diak' && idopont.diak_id !== null && idopont.tanarnak_van_fiokja) {

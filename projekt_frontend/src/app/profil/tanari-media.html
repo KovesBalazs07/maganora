@@ -1,0 +1,103 @@
+<section class="media">
+    @if (betoltes()) {
+    <p role="status">Fájlok betöltése…</p>
+    } @if (hiba()) {
+    <p class="hiba" role="alert">{{ hiba() }}</p>
+    } @if (uzenet()) {
+    <p role="status">{{ uzenet() }}</p>
+    } @if (folyamat() !== null) {
+    <p role="status">Feltöltés: {{ folyamat() }}%</p>
+    <progress [value]="folyamat()" max="100"></progress>
+    }
+    <section>
+        <h3 id="tanari-media" tabindex="-1">Profilkép</h3>
+        <p>JPEG, PNG vagy WebP; legfeljebb 5 MB.</p>
+        @if (kepElonezet) {
+        <img class="avatar" [src]="kepElonezet" alt="Kiválasztott profilkép előnézete" />
+        } @else if (kep(); as m) {
+        <img class="avatar" [src]="url(m.id)" alt="Jelenlegi profilkép" />
+        }
+        <label
+            >Profilkép kiválasztása<input
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                (change)="valaszt($event, 'profilkep')"
+        /></label>
+        <button type="button" (click)="feltolt('profilkep')" [disabled]="!kepFajl || elfoglalt()">
+            Profilkép feltöltése
+        </button>
+        @if (kep(); as m) {
+        <button type="button" class="masodlagos" (click)="torles(m)" [disabled]="elfoglalt()">
+            Profilkép törlése
+        </button>
+        }
+    </section>
+    <section>
+        <h3>Bemutatkozó videó</h3>
+        <p>MP4 vagy WebM; legfeljebb 100 MB.</p>
+        @if (video(); as m) {
+        <video controls preload="metadata" [src]="url(m.id)"></video>
+        }
+        <label
+            >Videó kiválasztása<input
+                type="file"
+                accept="video/mp4,video/webm"
+                (change)="valaszt($event, 'video')"
+        /></label>
+        <button type="button" (click)="feltolt('video')" [disabled]="!videoFajl || elfoglalt()">
+            Videó feltöltése
+        </button>
+        @if (video(); as m) {
+        <button type="button" class="masodlagos" (click)="torles(m)" [disabled]="elfoglalt()">
+            Videó törlése
+        </button>
+        }
+    </section>
+    <section>
+        <h3 id="tanari-oklevelek" tabindex="-1">Végzettségek és oklevelek</h3>
+        <p>Legfeljebb 10 kép; JPEG, PNG vagy WebP, képenként legfeljebb 10 MB.</p>
+        <p class="figyelmeztetes">
+            Feltöltés előtt takard ki vagy távolítsd el a személyes azonosítókat, a lakcímet és minden egyéb
+            szükségtelen személyes adatot. A közzétett dokumentumot mások is láthatják.
+        </p>
+        <label>Oklevél címe<input name="ujCim" [(ngModel)]="ujCim" [ngModelOptions]="{ standalone: true }" maxlength="150" /></label
+        ><label
+            >Rövid leírás (nem kötelező)<textarea name="ujLeiras" [(ngModel)]="ujLeiras" [ngModelOptions]="{ standalone: true }" maxlength="500"></textarea>
+        </label>
+        <label
+            >Oklevél képe<input
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                (change)="valaszt($event, 'oklevel')"
+        /></label>
+        @if (oklevelElonezet) {
+        <img class="oklevelkep" [src]="oklevelElonezet" alt="Kiválasztott oklevél előnézete" />
+        }
+        <label class="jelolo"
+            ><input type="checkbox" [(ngModel)]="engedely" [ngModelOptions]="{ standalone: true }" /> Jogosult vagyok a dokumentum
+            közzétételére.</label
+        >
+        <button
+            type="button"
+            (click)="feltolt('oklevel')"
+            [disabled]="!oklevelFajl || !ujCim.trim() || !engedely || elfoglalt() || oklevelek().length >= 10"
+        >
+            Oklevél hozzáadása
+        </button>
+        <div class="galeria">
+            @for (m of oklevelek(); track m.id) {
+            <article>
+                <a [href]="url(m.id)" target="_blank" rel="noopener"
+                    ><img class="oklevelkep" [src]="url(m.id)" [alt]="m.cim" /></a
+                ><label>Cím<input [(ngModel)]="m.cim" [ngModelOptions]="{ standalone: true }" maxlength="150" /></label
+                ><label>Leírás<textarea [(ngModel)]="m.leiras" [ngModelOptions]="{ standalone: true }" maxlength="500"></textarea></label
+                ><label>Sorrend<input type="number" min="0" max="10000" [(ngModel)]="m.sorrend" [ngModelOptions]="{ standalone: true }" /></label
+                ><button type="button" (click)="frissit(m)" [disabled]="elfoglalt()">Adatok mentése</button
+                ><button type="button" class="masodlagos" (click)="torles(m)" [disabled]="elfoglalt()">
+                    Törlés
+                </button>
+            </article>
+            }
+        </div>
+    </section>
+</section>

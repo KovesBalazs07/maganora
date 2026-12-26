@@ -22,7 +22,7 @@
             <button type="button" class="vissza" (click)="vissza()">Vissza a beszélgetésekhez</button>
             <div class="partner-fejlec"><span class="avatar" aria-hidden="true">{{ aktivPartnerNeve().slice(0, 1).toUpperCase() }}</span><div><h2 tabindex="-1" #chatCim>{{ aktivPartnerNeve() }}</h2><p>Beszélgetés</p></div></div>
           </div>
-          <div #uzenetLista class="uzenet-lista" aria-live="polite">
+          <div #uzenetLista class="uzenet-lista" role="log" aria-live="polite" aria-relevant="additions">
             @for (uzenet of uzenetek(); track uzenet.id) {
               <article class="uzenet" [class.sajat]="uzenet.kuldo_fiok_id === fiok.fiok()?.id">
                 <p>{{ uzenet.szoveg }}</p><time>{{ uzenet.elkuldve.slice(0, 16) }}</time>

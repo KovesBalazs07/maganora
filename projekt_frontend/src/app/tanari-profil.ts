@@ -15,6 +15,3 @@ export function listaNevek(lista: {ertek:string;nev:string}[], ertekek: string[]
 export function formaNeve(forma: string): string {
   return forma === 'mindkettő' ? 'Online és jelenléti' : forma === 'online' ? 'Online' : 'Jelenléti';
 }
-export function oradijSzoveg(osszeg: number | null | undefined): string {
-  return osszeg == null ? ' Ft / óra' : `${String(osszeg).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0')} Ft / óra (nettó)`;
-}

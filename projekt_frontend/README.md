@@ -2,7 +2,7 @@
 
 ## Regisztráció és bejelentkezés helyi futtatása
 
-1. Új adatbázisnál importáld a `Backend/database/setup.sql` fájlt MySQL-be. Ezután új és meglévő `maganora` adatbázisnál is importáld sorrendben a `Backend/database/fiokok.sql`, `Backend/database/lekerdezesek.sql` és `Backend/database/regisztracios_adatok.sql`, végül a `Backend/database/idopont_reszletek.sql`, majd a `Backend/database/tanari_profil.sql`, végül a `Backend/database/tanari_media.sql` fájlokat.
+1. Az adatbázis létrehozásához és a szükséges SQL-fájlok sorrendjéhez kövesd a [backend útmutatóját](../Backend/README.md).
 2. A `Backend/Szerver-side` mappában futtasd az `npm ci`, majd az `npm start` parancsot. Ha eltérnek a helyi adatbázis-beállításaid, add meg a `DB_HOST`, `DB_PORT`, `DB_USER` és `DB_PASSWORD` értékét környezeti változóként vagy a backend mappájában lévő `.env` fájlban.
 3. A `projekt_frontend` mappában futtasd az `npm ci`, majd az `npm start` parancsot. Nyisd meg a [helyi felületet](http://localhost:4200/). Ha a backend nem a 3000-es porton fut, állítsd át a célt a `proxy.conf.json` fájlban.
 

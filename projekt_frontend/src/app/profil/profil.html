@@ -17,27 +17,6 @@
           <strong class="allapot-jelveny" [class.jovahagyott]="fiok.jelentkezes_allapot === 'approved'" [class.elutasitott]="fiok.jelentkezes_allapot === 'rejected'">{{ fiok.jelentkezes_allapot === 'pending' ? 'Elbírálás alatt' : fiok.jelentkezes_allapot === 'approved' ? 'Jóváhagyva' : 'Elutasítva' }}</strong>
         </div>
       }
-      @if (fiok.jelentkezes_allapot === 'pending') {
-        <section class="dokumentumok" aria-labelledby="dokumentumok-cim">
-          <div class="dokumentumok-fejlec">
-            <h2 id="dokumentumok-cim">Jelentkezési dokumentumok</h2>
-            <p>A jelentkezésedhez szükséges dokumentumokat itt töltheted fel vagy cserélheted.</p>
-          </div>
-          <div class="dokumentum-mezok">
-            <div class="dokumentum-mezo">
-              <label for="profil-igazolvany">Személyazonosságot igazoló okmány</label>
-              <input id="profil-igazolvany" type="file" accept="image/jpeg,image/png,application/pdf" aria-describedby="dokumentum-formatum" (change)="dokumentumValasztas('igazolvany', $event)">
-            </div>
-            <div class="dokumentum-mezo">
-              <label for="profil-vegzettseg">Végzettséget igazoló dokumentum</label>
-              <input id="profil-vegzettseg" type="file" accept="image/jpeg,image/png,application/pdf" aria-describedby="dokumentum-formatum" (change)="dokumentumValasztas('vegzettseg', $event)">
-            </div>
-          </div>
-          <p id="dokumentum-formatum" class="dokumentum-formatum">PDF, JPEG vagy PNG · fájlonként legfeljebb 5 MB</p>
-          <button class="elsodleges dokumentum-gomb" type="button" [disabled]="dokumentumKuldes()" (click)="dokumentumokFeltoltese()">{{ dokumentumKuldes() ? 'Feltöltés…' : 'Dokumentumok feltöltése' }}</button>
-          @if (dokumentumUzenet()) { <p class="dokumentum-uzenet" role="status">{{ dokumentumUzenet() }}</p> }
-        </section>
-      }
     }
     @if (hiba()) { <p class="hiba" role="alert">{{ hiba() }}</p> }
     @if (bejelentkezesSzukseges()) { <a routerLink="/bejelentkezes">Bejelentkezés</a> }
@@ -64,7 +43,7 @@
           <fieldset class="cel-valaszto">
             <legend>Óra célja</legend>
             @for (cel of tanulasiCelok; track cel.ertek) {
-              <label><input type="checkbox" [checked]="celok.includes(cel.ertek)" (change)="celValt(cel.ertek, $any($event.target).checked)">{{ cel.nev }}</label>
+              <label><input type="checkbox" [checked]="celok.includes(cel.ertek)" (change)="celValtEsemeny(cel.ertek, $event)">{{ cel.nev }}</label>
             }
           </fieldset>
           <label for="profil-tipus">Óra típusa</label>
